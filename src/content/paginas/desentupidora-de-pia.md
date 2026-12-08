@@ -7,7 +7,7 @@ group: desentupimento
 order: 4
 intro: "Pia cheia de água parada e louça acumulada? Desentupimos pias de cozinha, banheiro, lavatórios e tanques."
 cardText: "Cozinha, banheiro, lavatório e tanque."
-related: [esgotamento-de-caixa-de-gordura, desentupimento-de-colunas, desentupidora-de-ralo]
+related: [como-desentupir-pia-de-cozinha, esgotamento-de-caixa-de-gordura, desentupimento-de-colunas, desentupidora-de-ralo]
 faq:
   - q: "Posso usar soda cáustica na pia?"
     a: "Não é recomendado. Produtos químicos fortes podem danificar a tubulação e são perigosos para a pele e os olhos. O mais seguro é chamar um profissional."
@@ -26,6 +26,8 @@ Atendemos pias de cozinha, banheiros, lavatórios e tanques, em casas, apartamen
 - Descarte restos de comida no lixo, não na pia.
 - Recolha fios de cabelo e outros sólidos nas pias de banheiro.
 - Use ralo com tela para reter resíduos.
+
+Quer tentar antes de chamar? Veja o guia [como desentupir pia de cozinha](/como-desentupir-pia-de-cozinha/), com os cuidados de segurança.
 
 ## Quando o problema volta sempre
 

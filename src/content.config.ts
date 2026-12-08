@@ -7,8 +7,8 @@ const paginas = defineCollection({
     title: z.string(),            // H1
     seoTitle: z.string().max(62), // <title>
     description: z.string().min(80).max(160),
-    kind: z.enum(['hub', 'servico', 'local', 'institucional']),
-    group: z.enum(['desentupimento', 'esgotamento', 'hidraulica', 'local', 'institucional']),
+    kind: z.enum(['hub', 'servico', 'local', 'institucional', 'guia']),
+    group: z.enum(['desentupimento', 'esgotamento', 'hidraulica', 'local', 'institucional', 'guias']),
     order: z.number().default(100),
     intro: z.string(),            // lead acima da dobra
     cardText: z.string().optional(),
