@@ -14,7 +14,7 @@ export async function getStaticPaths() {
 const { entry, all } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
-const mid = data.kind === 'local' ? [{ name: 'Áreas atendidas', path: '/areas-atendidas/' }] : data.kind === 'hub' || data.group === 'institucional' ? [] : [{ name: 'Serviços', path: '/desentupidora/' }];
+const mid = data.kind === 'local' ? [{ name: 'Áreas atendidas', path: '/areas-atendidas/' }] : data.kind === 'hub' || data.kind === 'guia' || data.group === 'institucional' ? [] : [{ name: 'Serviços', path: '/desentupidora/' }];
 const crumbs = [{ name: 'Início', path: '/' }, ...mid, { name: data.title, path: `/${entry.id}/` }];
 const byId = new Map(all.map((p) => [p.id, p]));
 const related = data.related.map((id) => byId.get(id)).filter(Boolean);
@@ -43,6 +43,7 @@ const pageType = entry.id === 'contato' ? 'ContactPage' : entry.id === 'sobre-no
       {isService && <span class="badge">{SITE.openingHoursText}</span>}
       <h1>{data.title}</h1>
       <p class="lead">{data.intro}</p>
+      {data.kind === 'guia' && <p style="color:#5b6b78;font-size:.9rem;margin:.4rem 0 0">Atualizado em {data.updated.toLocaleDateString('pt-BR', { timeZone: 'UTC' })}</p>}
       <div class="btns">
         <a class="btn btn-primary" href={telLink}>Ligar {SITE.phoneDisplay}</a>
         <a class="btn btn-wa" href={waLink(`Olá! Preciso de ajuda com: ${data.title}.`)} rel="noopener">Chamar no WhatsApp</a>

@@ -7,6 +7,7 @@ const cols = [
   { h: 'Desentupimento', items: by('desentupimento') },
   { h: 'Esgotamento e limpeza', items: by('esgotamento') },
   { h: 'Onde atendemos', items: by('local') },
+  { h: 'Guias', items: by('guias') },
 ];
 const year = new Date().getFullYear();
 ---
@@ -19,7 +20,7 @@ const year = new Date().getFullYear();
         <p><a href={telLink}>{SITE.phoneDisplay}</a><br /><a href={waLink()} rel="noopener">WhatsApp</a></p>
         <p>{SITE.openingHoursText}.</p>
       </div>
-      {cols.map((c) => (
+      {cols.filter((c) => c.items.length).map((c) => (
         <div>
           <h2>{c.h}</h2>
           <ul>{c.items.map((i) => <li><a href={`/${i.id}/`}>{i.data.title}</a></li>)}</ul>
