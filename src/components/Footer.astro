@@ -6,6 +6,7 @@ const by = (g: string) => all.filter((p) => p.data.group === g && p.data.kind !=
 const cols = [
   { h: 'Desentupimento', items: by('desentupimento') },
   { h: 'Esgotamento e limpeza', items: by('esgotamento') },
+  { h: 'Onde atendemos', items: by('local') },
 ];
 const year = new Date().getFullYear();
 ---
