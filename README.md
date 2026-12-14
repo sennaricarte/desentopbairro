@@ -35,11 +35,11 @@ Configure o redirecionamento **www → apex** em *Vercel > Domains* (o status é
 
 O código do Google Tag Manager está pronto (`src/components/ConsentGtm.astro`), com banner de consentimento LGPD e eventos `click_whatsapp` / `click_telefone` no `dataLayer`. Ele fica **inativo** até a ativação:
 
-1. Na Vercel, definir a variável de ambiente pública `PUBLIC_GTM_ID` (ex.: `GTM-XXXXXXX`) e fazer um novo deploy.
+1. Na Vercel, definir a variável de ambiente pública `PUBLIC_GTM_ID` com o ID real do contêiner (formato `GTM-` seguido de letras e números; valor inválido ou placeholder é ignorado e nada carrega) e fazer um novo deploy.
 2. No GTM, criar a tag do GA4 e os acionadores de evento personalizado `click_whatsapp` e `click_telefone`.
 3. Publicar o contêiner do GTM.
 
-Sem `PUBLIC_GTM_ID`, nenhum script do Google carrega e nenhum banner aparece. O Vercel Web Analytics segue ativo como antes.
+Sem `PUBLIC_GTM_ID` válido, nenhum script do Google carrega e nenhum banner aparece. Com o ID válido, vale o Consent Mode v2: tudo negado por padrão, GTM só após o aceite, e a revogação pelo link "Cookies" do rodapé nega o consentimento, apaga os cookies `_ga*`/`_gid` e impede o carregamento nas próximas páginas. O Vercel Web Analytics segue ativo como antes.
 
 ## Pendências antes de escalar
 

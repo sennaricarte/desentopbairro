@@ -26,9 +26,9 @@ Não vendemos seus dados. Compartilhamos apenas o necessário para executar o se
 
 Usamos o Vercel Web Analytics para estatísticas agregadas de visitação (páginas acessadas e cliques nos botões de telefone e WhatsApp), sem cookies de publicidade.
 
-Também podemos usar o Google Analytics, carregado pelo Google Tag Manager, para entender como o site é usado. Essa medição só é ativada com o seu consentimento: na primeira visita, um aviso permite aceitar ou recusar os cookies de medição. Se você recusar, nada muda no atendimento — telefone e WhatsApp funcionam normalmente.
+Também podemos usar o Google Analytics, carregado pelo Google Tag Manager, para entender como o site é usado. Quando essa medição estiver ativa, ela só funciona com o seu consentimento: um aviso no site permite aceitar ou recusar os cookies de medição, e sem o seu aceite nenhum cookie de medição do Google é gravado. Enquanto a medição não estiver ativa, nenhum aviso é exibido e nenhum cookie de medição do Google é gravado. Se você recusar, nada muda no atendimento — telefone e WhatsApp funcionam normalmente.
 
-Para rever ou revogar a sua escolha a qualquer momento, use o link "Cookies" no rodapé do site. Você também pode apagar os cookies e dados do site nas configurações do seu navegador.
+Quando o aviso de cookies estiver disponível, você pode rever ou revogar a sua escolha a qualquer momento pelo link "Cookies" no rodapé do site: ao revogar, a medição é desligada e os cookies do Google Analytics são apagados do seu navegador. Você também pode apagar os cookies e dados do site nas configurações do seu navegador.
 
 ## Seus direitos (LGPD)
 

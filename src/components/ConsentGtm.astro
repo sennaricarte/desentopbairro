@@ -1,7 +1,11 @@
 ---
-// GTM somente após consentimento (LGPD). Sem PUBLIC_GTM_ID na Vercel,
-// nada é renderizado: código pronto e inativo até a ativação.
-const gtmId = import.meta.env.PUBLIC_GTM_ID as string | undefined;
+// GTM somente após consentimento (LGPD). Sem PUBLIC_GTM_ID válido na Vercel,
+// nada é renderizado: código pronto e inativo até a ativação. Valor com
+// espaços é aparado; formato inválido ou placeholder de exemplo (GTM-XXXXXXX)
+// é tratado como se a variável não existisse.
+const rawGtmId = (import.meta.env.PUBLIC_GTM_ID as string | undefined)?.trim() ?? '';
+const gtmId =
+  /^GTM-[A-Z0-9]{4,}$/.test(rawGtmId) && !/^GTM-X+$/.test(rawGtmId) ? rawGtmId : undefined;
 ---
 {gtmId && (
   <div id="consent-banner" class="consent" role="region" aria-label="Consentimento de cookies" hidden>
@@ -18,6 +22,40 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID as string | undefined;
       var KEY = 'db-consent';
       var banner = document.getElementById('consent-banner');
       window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      // Consent Mode v2: tudo negado por padrão, antes de qualquer tag.
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      function applyConsent(granted) {
+        var state = granted ? 'granted' : 'denied';
+        gtag('consent', 'update', {
+          ad_storage: state,
+          ad_user_data: state,
+          ad_personalization: state,
+          analytics_storage: state
+        });
+      }
+      function clearGaCookies() {
+        var host = location.hostname;
+        var bare = host.replace(/^www\./, '');
+        var domains = ['', host, '.' + host, bare, '.' + bare];
+        document.cookie.split(';').forEach(function (part) {
+          var name = part.split('=')[0].trim();
+          if (!/^(_ga(_.*)?|_gid|_gat(_.*)?)$/.test(name)) return;
+          domains.forEach(function (domain) {
+            document.cookie =
+              name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' +
+              (domain ? '; domain=' + domain : '');
+          });
+        });
+      }
       function loadGtm() {
         if (window.__dbGtmLoaded) return;
         window.__dbGtmLoaded = true;
@@ -32,12 +70,23 @@ const gtmId = import.meta.env.PUBLIC_GTM_ID as string | undefined;
       function show() { if (banner) banner.hidden = false; }
       function hide() { if (banner) banner.hidden = true; }
       var current = choice();
-      if (current === 'granted') loadGtm();
-      else if (current !== 'denied') show();
+      if (current === 'granted') { applyConsent(true); loadGtm(); }
+      else if (current === 'denied') { applyConsent(false); clearGaCookies(); }
+      else show();
       var accept = document.getElementById('consent-accept');
       var refuse = document.getElementById('consent-refuse');
-      if (accept) accept.addEventListener('click', function () { save('granted'); hide(); loadGtm(); });
-      if (refuse) refuse.addEventListener('click', function () { save('denied'); hide(); });
+      if (accept) accept.addEventListener('click', function () {
+        save('granted'); hide(); applyConsent(true); loadGtm();
+      });
+      if (refuse) refuse.addEventListener('click', function () {
+        // Revogação: nega o consentimento (Consent Mode), apaga os cookies
+        // do Google Analytics e impede o carregamento do GTM nas próximas
+        // páginas. Se o GTM já carregou nesta página, o script já executado
+        // não é removido da sessão, mas as tags param de medir com o
+        // consentimento negado e os eventos de clique deixam de ser enviados.
+        save('denied'); hide(); applyConsent(false); clearGaCookies();
+        setTimeout(clearGaCookies, 500);
+      });
       // Link "Cookies" no rodapé reabre a escolha (revogação).
       document.addEventListener('click', function (e) {
         var t = e.target;
