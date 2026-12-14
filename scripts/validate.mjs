@@ -15,7 +15,8 @@ for (const f of pages) {
   if (!t) err(f, 'sem <title>'); else { if (t.length > 62) err(f, `title ${t.length} chars`); if (titles.has(t)) err(f, `title duplicado com ${titles.get(t)}`); titles.set(t, f); }
   if (!d) err(f, 'sem meta description'); else { if (d.length < 80 || d.length > 160) err(f, `description ${d.length} chars`); if (descs.has(d)) err(f, `description duplicada com ${descs.get(d)}`); descs.set(d, f); }
   const h1 = (h.match(/<h1[ >]/g) || []).length; if (h1 !== 1) err(f, `${h1} H1`);
-  if (!/<link rel="canonical" href="https:\/\/desentopbairro\.com\.br\/[^"]*\/?"/.test(h)) err(f, 'canonical ausente/errado');
+  if (!is404 && !/<link rel="canonical" href="https:\/\/desentopbairro\.com\.br\/[^"]*\/?"/.test(h)) err(f, 'canonical ausente/errado');
+  if (is404 && /rel="canonical"/.test(h)) err(f, '404 não deve ter canonical');
   if (!is404 && !/index, follow/.test(h)) err(f, 'robots não é index,follow');
   for (const m of h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) { try { JSON.parse(m[1]); } catch { err(f, 'JSON-LD inválido'); } }
   if (!is404 && !/application\/ld\+json/.test(h)) err(f, 'sem JSON-LD');
@@ -30,5 +31,7 @@ const sm = existsSync(join(DIST, 'sitemap-0.xml')) ? readFileSync(join(DIST, 'si
 const urls = [...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 for (const u of urls) if (!routes.has(new URL(u).pathname)) err('sitemap', `URL sem página: ${u}`);
 if (urls.some((u) => u.includes('404'))) err('sitemap', '404 no sitemap');
+const lastmods = [...sm.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].length;
+if (urls.length && lastmods < urls.length) err('sitemap', `lastmod em ${lastmods}/${urls.length} URLs`);
 console.log(`\n${pages.length} páginas, ${urls.length} URLs no sitemap, ${errors} erro(s).`);
 process.exit(errors ? 1 : 0);

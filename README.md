@@ -8,7 +8,7 @@ Site em **Astro 7** (estático), reconstruído a partir do backup WordPress/Elem
 npm install
 npm run dev        # desenvolvimento
 npm run build      # gera dist/
-node scripts/validate.mjs   # QA pós-build (title, description, H1, canonical, JSON-LD, links, termos proibidos, telefone único)
+npm run validate            # QA pós-build (title, description, H1, canonical, JSON-LD, links, termos proibidos, telefone único)
 ```
 
 ## Estrutura
@@ -31,16 +31,26 @@ node scripts/validate.mjs   # QA pós-build (title, description, H1, canonical, 
 
 Configure o redirecionamento **www → apex** em *Vercel > Domains* (o status é definido ali, não no vercel.json).
 
-## Pendências antes de escalar (CONFIRMAR com o dono)
+## Medição (GTM/GA4)
 
-1. **Horário:** o texto "24 horas, todos os dias" veio do site antigo; o schema declara 00:00–23:59.
-2. **Cobertura:** "Grande SP, interior e litoral" e a lista de cidades do Vale do Ribeira vieram do site antigo.
-3. **Telefone único:** (15) 99778-2797. O site antigo tinha também (11) 96196-3382 e (13) 99777-8162, removidos.
-4. **Endereço:** modelo SAB, sem `address` no schema. Se houver endereço real, adicione e cadastre o Perfil da Empresa no Google.
-5. **Licenças:** limpa fossa, lamas, poço e resíduos exigem destinação autorizada (órgão ambiental). Confirme as licenças antes de reforçar essas páginas.
-6. **Fotos próprias:** o site antigo usava imagens de banco/terceiros e um selo falso "Google 5 estrelas". Nada disso foi reaproveitado. Só a logo foi mantida. Adicione fotos reais de equipe e equipamentos.
-7. **Razão social/CNPJ** na política de privacidade e rodapé.
-8. **Search Console e GA4:** verificar o domínio e enviar `/sitemap-index.xml`.
+O código do Google Tag Manager está pronto (`src/components/ConsentGtm.astro`), com banner de consentimento LGPD e eventos `click_whatsapp` / `click_telefone` no `dataLayer`. Ele fica **inativo** até a ativação:
+
+1. Na Vercel, definir a variável de ambiente pública `PUBLIC_GTM_ID` (ex.: `GTM-XXXXXXX`) e fazer um novo deploy.
+2. No GTM, criar a tag do GA4 e os acionadores de evento personalizado `click_whatsapp` e `click_telefone`.
+3. Publicar o contêiner do GTM.
+
+Sem `PUBLIC_GTM_ID`, nenhum script do Google carrega e nenhum banner aparece. O Vercel Web Analytics segue ativo como antes.
+
+## Pendências antes de escalar
+
+Confirmado pelo dono em 2026-12-14: atendimento 24 horas todos os dias e cobertura em Registro, nas 16 cidades do Vale do Ribeira listadas e em Itararé. Search Console verificado, sitemap enviado e pedidos de indexação das páginas fora do índice agendados.
+
+1. **Telefone único:** (15) 99778-2797. O site antigo tinha também (11) 96196-3382 e (13) 99777-8162, removidos.
+2. **Endereço:** modelo SAB, sem `address` no schema. Se houver endereço real, adicione e cadastre o Perfil da Empresa no Google.
+3. **Licenças:** limpa fossa, lamas, poço e resíduos exigem destinação autorizada (órgão ambiental). Confirme as licenças antes de reforçar essas páginas.
+4. **Fotos próprias:** o site antigo usava imagens de banco/terceiros e um selo falso "Google 5 estrelas". Nada disso foi reaproveitado. Só a logo foi mantida. Adicione fotos reais de equipe e equipamentos.
+5. **Razão social/CNPJ** na política de privacidade e rodapé.
+6. **GA4/GTM:** ativar conforme a seção "Medição" acima.
 
 ## O que foi removido do site antigo (e por quê)
 

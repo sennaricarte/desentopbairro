@@ -24,6 +24,8 @@ const children = data.kind === 'hub'
 const locals = entry.id === 'areas-atendidas' ? all.filter((p) => p.data.kind === 'local') : [];
 const fotoImg = data.foto ? await getImage({ src: FOTOS[data.foto].src, width: 1200, format: 'jpg' }) : null;
 const isService = data.kind === 'servico' || data.kind === 'local';
+const isGuia = data.kind === 'guia';
+const showUpdated = isGuia || entry.id === 'politica-de-privacidade';
 const pageType = entry.id === 'contato' ? 'ContactPage' : entry.id === 'sobre-nos' ? 'AboutPage' : data.kind === 'hub' ? 'CollectionPage' : 'WebPage';
 ---
 <Base
@@ -35,6 +37,8 @@ const pageType = entry.id === 'contato' ? 'ContactPage' : entry.id === 'sobre-no
   service={isService ? { name: data.title, areaServed: data.areaServed } : null}
   faq={data.faq}
   pageType={pageType}
+  ogType={isGuia ? 'article' : 'website'}
+  article={isGuia ? { headline: data.title, dateModified: data.updated.toISOString().slice(0, 10) } : null}
   image={fotoImg ? { url: new URL(fotoImg.src, SITE.url).href, alt: FOTOS[data.foto!].alt, width: fotoImg.attributes.width, height: fotoImg.attributes.height } : undefined}
 >
   <section class="hero">
@@ -43,7 +47,7 @@ const pageType = entry.id === 'contato' ? 'ContactPage' : entry.id === 'sobre-no
       {isService && <span class="badge">{SITE.openingHoursText}</span>}
       <h1>{data.title}</h1>
       <p class="lead">{data.intro}</p>
-      {data.kind === 'guia' && <p style="color:#5b6b78;font-size:.9rem;margin:.4rem 0 0">Atualizado em {data.updated.toLocaleDateString('pt-BR', { timeZone: 'UTC' })}</p>}
+      {showUpdated && <p style="color:#5b6b78;font-size:.9rem;margin:.4rem 0 0">Atualizado em {data.updated.toLocaleDateString('pt-BR', { timeZone: 'UTC' })}</p>}
       <div class="btns">
         <a class="btn btn-primary" href={telLink}>Ligar {SITE.phoneDisplay}</a>
         <a class="btn btn-wa" href={waLink(`Olá! Preciso de ajuda com: ${data.title}.`)} rel="noopener">Chamar no WhatsApp</a>
