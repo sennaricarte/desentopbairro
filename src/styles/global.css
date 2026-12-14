@@ -1,8 +1,8 @@
 :root{
   --blue:#0b6fb8; --blue-d:#084f85; --blue-l:#e8f3fb;
-  --orange:#e8660c; --orange-d:#b84d05;
+  --orange:#c2510a; --orange-d:#9c3d03;
   --ink:#14212b; --muted:#4b5b68; --line:#d9e2e9; --bg:#fff; --bg2:#f5f8fa;
-  --wa:#128c4a; --radius:12px; --max:1120px;
+  --wa:#0e7a3f; --radius:12px; --max:1120px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -99,3 +99,10 @@ details.faq p{margin:0 0 14px}
 .galeria{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .galeria .foto{margin:0}
 .galeria .foto img{aspect-ratio:4/3;object-fit:cover}
+
+/* banner de consentimento (GTM/GA4) */
+.consent{position:fixed;left:12px;right:12px;bottom:84px;z-index:70;max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 12px 32px rgba(11,41,64,.18);padding:16px 18px}
+.consent p{margin:0 0 12px;font-size:.95rem}
+.consent-btns{display:flex;gap:10px;flex-wrap:wrap}
+.consent-btns .btn{min-height:44px;padding:10px 20px}
+@media(min-width:900px){.consent{bottom:16px}}

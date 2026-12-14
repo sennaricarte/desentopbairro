@@ -5,6 +5,7 @@ import JsonLd from '../components/JsonLd.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MobileBar from '../components/MobileBar.astro';
+import ConsentGtm from '../components/ConsentGtm.astro';
 interface Crumb { name: string; path: string }
 interface Props {
   title: string; description: string; noindex?: boolean;
@@ -13,8 +14,10 @@ interface Props {
   faq?: { q: string; a: string }[];
   pageType?: 'WebPage' | 'ContactPage' | 'AboutPage' | 'CollectionPage';
   image?: { url: string; alt: string; width?: number; height?: number };
+  ogType?: 'website' | 'article'; canonical?: boolean;
+  article?: { headline: string; dateModified: string } | null;
 }
-const { title, description, noindex = false, pageName, crumbs = [], service = null, faq = [], pageType = 'WebPage', image } = Astro.props;
+const { title, description, noindex = false, pageName, crumbs = [], service = null, faq = [], pageType = 'WebPage', image, ogType = 'website', canonical = true, article = null } = Astro.props;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -25,8 +28,8 @@ const { title, description, noindex = false, pageName, crumbs = [], service = nu
     <meta name="format-detection" content="telephone=yes" />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <Seo title={title} description={description} noindex={noindex} />
-    <JsonLd pageName={pageName ?? title} description={description} crumbs={crumbs} service={service} faq={faq} pageType={pageType} image={image} />
+    <Seo title={title} description={description} noindex={noindex} ogType={ogType} canonical={canonical} />
+    <JsonLd pageName={pageName ?? title} description={description} crumbs={crumbs} service={service} faq={faq} pageType={pageType} image={image} article={article} />
   </head>
   <body>
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -34,6 +37,7 @@ const { title, description, noindex = false, pageName, crumbs = [], service = nu
     <main id="conteudo"><slot /></main>
     <Footer />
     <MobileBar />
+    <ConsentGtm />
     <script>
       // Vercel Web Analytics + eventos de conversão (telefone e WhatsApp).
       import { inject, track } from '@vercel/analytics';

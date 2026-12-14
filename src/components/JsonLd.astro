@@ -7,8 +7,9 @@ interface Props {
   faq?: { q: string; a: string }[];
   pageType?: 'WebPage' | 'ContactPage' | 'AboutPage' | 'CollectionPage';
   image?: { url: string; alt: string; width?: number; height?: number };
+  article?: { headline: string; dateModified: string } | null;
 }
-const { pageName, description, crumbs = [], service = null, faq = [], pageType = 'WebPage', image } = Astro.props;
+const { pageName, description, crumbs = [], service = null, faq = [], pageType = 'WebPage', image, article = null } = Astro.props;
 const abs = (p: string) => new URL(p, SITE.url).href;
 const url = abs(Astro.url.pathname);
 const BUSINESS = abs('/#negocio');
@@ -57,6 +58,14 @@ if (image) {
   page.primaryImageOfPage = { '@id': url + '#imagem' };
   page.image = { '@id': url + '#imagem' };
   graph.push({ '@type': 'ImageObject', '@id': url + '#imagem', url: image.url, contentUrl: image.url, caption: image.alt, width: image.width, height: image.height });
+}
+if (article) {
+  graph.push({
+    '@type': 'Article', '@id': url + '#artigo', headline: article.headline, description,
+    inLanguage: 'pt-BR', dateModified: article.dateModified,
+    author: { '@id': BUSINESS }, publisher: { '@id': BUSINESS },
+    mainEntityOfPage: { '@id': url + '#pagina' }, image: abs('/og.png'),
+  });
 }
 const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 ---
