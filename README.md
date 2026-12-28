@@ -58,3 +58,4 @@ Confirmado pelo dono em 2026-12-14: atendimento 24 horas todos os dias e cobertu
 - Alegações sem prova: "número 1 no Google", "mais bem avaliada", "milhares de clientes", "chegamos em 30 minutos", "não cobramos visita", 15/20/30 anos de experiência (três versões diferentes), "única sem reclamações".
 - Placeholders do template Envato ("Time has changed", "Create your own").
 - Duplicidade: duas páginas idênticas de regiões/cidades; dois posts de Registro; página de Itararé com ~99 linhas repetidas e keyword stuffing.
+<!-- teste de build 2026-12-28 -->
