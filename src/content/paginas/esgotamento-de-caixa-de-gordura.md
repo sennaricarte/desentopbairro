@@ -6,6 +6,7 @@ kind: servico
 group: esgotamento
 order: 16
 intro: "Caixa de gordura cheia causa mau cheiro e entupimento de pias e colunas. A limpeza periódica evita o problema."
+foto: caixa-gordura
 cardText: "Sucção e limpeza de caixas de gordura."
 related: [desentupidora-de-pia, desentupimento-de-colunas, hidrojateamento, limpa-fossa, desentupidora-registro-sp]
 faq:
