@@ -7,7 +7,7 @@ group: desentupidora
 order: 32
 intro: "Desentupidora em Itapetininga com atendimento 24 horas, para casas, comércios, restaurantes e condomínios. Equipe com mais de 15 anos de experiência, chegada em 30 a 45 minutos no centro e em 45 a 70 minutos na zona rural e nos bairros afastados. Ligue ou chame no WhatsApp (15) 99778-2797."
 foto: caixa-gordura
-related: ["desentupidora-sorocaba-sp", "desentupidora-itu-sp", "desentupidora-24-horas-itarare", "desentupidora-de-pia", "desentupidora-de-ralo", "desentupidora-de-vaso-sanitario", "limpa-fossa", "desentupidora-de-caixa-de-gordura", "hidrojateamento", "desentupidora-de-esgoto", "areas-atendidas"]
+related: ["desentupidora-sorocaba-sp", "desentupidora-itu-sp", "desentupidora-24-horas-itarare", "desentupidora-de-pia", "desentupidora-de-ralo", "desentupidora-de-vasos-sanitarios", "limpa-fossa", "esgotamento-de-caixa-de-gordura", "hidrojateamento", "desentupidora-de-rede-de-esgotos", "areas-atendidas"]
 faq:
   - q: "Vocês atendem Itapetininga 24 horas, inclusive de madrugada?"
     a: "Sim. O atendimento em Itapetininga é 24 horas, todos os dias, inclusive feriados. Em emergências como vaso transbordando, esgoto retornando ou fossa cheia, ligue ou chame no WhatsApp (15) 99778-2797 e a equipe mais próxima é acionada."
