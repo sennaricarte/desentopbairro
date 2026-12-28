@@ -6,6 +6,7 @@ kind: servico
 group: desentupimento
 order: 4
 intro: "Pia cheia de água parada e louça acumulada? Desentupimos pias de cozinha, banheiro, lavatórios e tanques."
+foto: maquina-cabo
 cardText: "Cozinha, banheiro, lavatório e tanque."
 related: [como-desentupir-pia-de-cozinha, esgotamento-de-caixa-de-gordura, desentupimento-de-colunas, desentupidora-de-ralo, desentupidora-registro-sp]
 faq:
