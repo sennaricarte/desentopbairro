@@ -1,18 +1,19 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+
 const paginas = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/paginas' }),
   schema: z.object({
-    title: z.string(),            // H1
+    title: z.string(), // H1
     seoTitle: z.string().max(62), // <title>
     description: z.string().min(80).max(160),
     kind: z.enum(['hub', 'servico', 'local', 'institucional', 'guia']),
     group: z.enum(['desentupimento', 'esgotamento', 'hidraulica', 'local', 'institucional', 'guias']),
     order: z.number().default(100),
-    intro: z.string(),            // lead acima da dobra
+    intro: z.string(), // lead acima da dobra
     cardText: z.string().optional(),
-    foto: z.enum(['cabo', 'ralo', 'escavacao', 'parede']).optional(),
+    foto: z.enum(['cabo', 'ralo', 'escavacao', 'parede', 'maquina-cabo', 'maquina-rotativa', 'ralo-quintal', 'caixa-gordura', 'fossa']).optional(),
     related: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     areaServed: z.array(z.string()).default([]),
@@ -20,5 +21,4 @@ const paginas = defineCollection({
     updated: z.coerce.date().default(new Date('2026-10-20')),
   }),
 });
-
 export const collections = { paginas };
