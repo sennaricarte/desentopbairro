@@ -6,7 +6,7 @@ kind: institucional
 group: institucional
 order: 90
 intro: "Atendemos Sorocaba e região do DDD 15. Para outras cidades, confirme a disponibilidade pelo telefone ou WhatsApp."
-related: [desentupidora-sorocaba-sp, desentupidora-itu-sp, desentupidora, desentupidora-registro-sp, desentupidora-24-horas-itarare]
+related: [desentupidora-sorocaba-sp, desentupidora-itu-sp, desentupidora, desentupidora-24-horas-itarare]
 updated: 2026-12-28
 ---
 ## Onde atendemos
@@ -18,7 +18,7 @@ A Desentop Bairro atende **Sorocaba e região (DDD 15)**. As cidades com página
 
 Para cidades vizinhas da região de Sorocaba, como Votorantim, Araçoiaba da Serra, Porto Feliz e Piedade, confirme a cobertura pelo telefone ou WhatsApp antes de agendar.
 
-As páginas de Registro e Itararé continuam disponíveis no site; a remoção delas é uma etapa separada e não faz parte deste lote.
+A página de Itararé continua disponível no site.
 
 ## Como confirmar a sua região
 
