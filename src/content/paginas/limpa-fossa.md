@@ -6,6 +6,7 @@ kind: servico
 group: esgotamento
 order: 11
 intro: "Fossa cheia causa mau cheiro, refluxo e contaminação do solo. O esvaziamento periódico evita esses problemas."
+foto: fossa
 cardText: "Fossa séptica e sumidouro, com sucção a vácuo."
 related: [esgotamento-de-lamas, coleta-e-transportes-de-residuos, hidrojateamento, desentupidora-registro-sp, esgotamento-de-caixa-de-gordura]
 faq:
