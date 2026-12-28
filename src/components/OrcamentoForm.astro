@@ -1,0 +1,106 @@
+---
+// Formulário de orçamento via WhatsApp — páginas de cidade (kind: local).
+// Sem backend: o botão monta a mensagem com os campos e abre o WhatsApp da Desentop.
+interface Props {
+  cidade?: string;
+}
+const { cidade } = Astro.props;
+---
+
+<section class="orcamento" data-cidade={cidade ?? ''} aria-label="Pedir orçamento pelo WhatsApp">
+  <h2>Peça seu orçamento pelo WhatsApp</h2>
+  <p>Preencha os campos e envie: a mensagem já vai pronta para o WhatsApp da Desentop Bairro{cidade ? ` em ${cidade}` : ''} — (15) 99778-2797.</p>
+  <form id="orcamento-form">
+    <label>
+      Nome
+      <input type="text" name="nome" required autocomplete="name" placeholder="Seu nome" />
+    </label>
+    <label>
+      WhatsApp
+      <input type="tel" name="whatsapp" required autocomplete="tel" placeholder="(15) 99999-9999" />
+    </label>
+    <label>
+      Bairro
+      <input type="text" name="bairro" required placeholder="Seu bairro" />
+    </label>
+    <label>
+      Serviço
+      <select name="servico" required>
+        <option value="" selected>Escolha o serviço</option>
+        <option value="Desentupimento de pia">Desentupimento de pia</option>
+        <option value="Desentupimento de ralo">Desentupimento de ralo</option>
+        <option value="Vaso sanitário entupido">Vaso sanitário entupido</option>
+        <option value="Desentupimento de esgoto">Desentupimento de esgoto</option>
+        <option value="Desentupimento de coluna">Desentupimento de coluna</option>
+        <option value="Limpeza de caixa de gordura">Limpeza de caixa de gordura</option>
+        <option value="Limpa fossa">Limpa fossa</option>
+        <option value="Hidrojateamento">Hidrojateamento</option>
+        <option value="Vídeo inspeção">Vídeo inspeção</option>
+        <option value="Outro">Outro</option>
+      </select>
+    </label>
+    <label>
+      O que está acontecendo?
+      <textarea name="descricao" rows="4" required placeholder="Descreva o problema: onde, quando começou, se há refluxo ou borbulha..."></textarea>
+    </label>
+    <button class="btn btn-wa" type="submit">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<script>
+  const form = document.getElementById('orcamento-form');
+  if (form instanceof HTMLFormElement) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const dados = new FormData(form);
+      const cidade = form.closest('.orcamento')?.getAttribute('data-cidade') ?? '';
+      const linhas = [
+        'Olá! Quero pedir um orçamento de desentupimento.',
+        cidade ? `Cidade: ${cidade}` : '',
+        `Nome: ${String(dados.get('nome') ?? '')}`,
+        `WhatsApp: ${String(dados.get('whatsapp') ?? '')}`,
+        `Bairro: ${String(dados.get('bairro') ?? '')}`,
+        `Serviço: ${String(dados.get('servico') ?? '')}`,
+        `O que está acontecendo: ${String(dados.get('descricao') ?? '')}`,
+      ].filter(Boolean);
+      const url = `https://wa.me/5515997782797?text=${encodeURIComponent(linhas.join('\n'))}`;
+      window.open(url, '_blank', 'noopener');
+    });
+  }
+</script>
+
+<style>
+  .orcamento {
+    margin: 2.5rem 0 0;
+    padding: 1.5rem;
+    border: 1px solid #dfe7ec;
+    border-radius: 12px;
+    background: #f6f9fb;
+  }
+  .orcamento h2 {
+    margin-top: 0;
+  }
+  .orcamento form {
+    display: grid;
+    gap: 0.9rem;
+  }
+  .orcamento label {
+    display: grid;
+    gap: 0.35rem;
+    font-weight: 600;
+  }
+  .orcamento input,
+  .orcamento select,
+  .orcamento textarea {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #b9c6cf;
+    border-radius: 8px;
+    font: inherit;
+    background: #fff;
+  }
+  .orcamento button {
+    justify-self: start;
+    cursor: pointer;
+  }
+</style>

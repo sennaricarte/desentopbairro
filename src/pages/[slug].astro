@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Crumbs from '../components/Crumbs.astro';
 import Foto from '../components/Foto.astro';
+import OrcamentoForm from '../components/OrcamentoForm.astro';
 import { getImage } from 'astro:assets';
 import { FOTOS } from '../config/fotos';
 import { SITE, telLink, waLink } from '../config/site';
@@ -90,6 +91,8 @@ const pageType = entry.id === 'contato' ? 'ContactPage' : entry.id === 'sobre-no
           ))}
         </>
       )}
+
+      {data.kind === 'local' && <OrcamentoForm cidade={data.areaServed?.[0]} />}
     </article>
 
     <aside class="aside">
