@@ -21,7 +21,7 @@ const related = data.related.map((id) => byId.get(id)).filter(Boolean);
 const children = data.kind === 'hub'
   ? all.filter((p) => p.id !== entry.id && p.data.kind !== 'hub' && ['desentupimento', 'esgotamento', 'hidraulica'].includes(p.data.group) && !p.data.noindex).sort((a, b) => a.data.order - b.data.order)
   : [];
-const locals = entry.id === 'areas-atendidas' ? all.filter((p) => p.data.kind === 'local') : [];
+const locals = entry.id === 'areas-atendidas' ? all.filter((p) => p.data.kind === 'local' && !p.data.noindex) : [];
 const fotoImg = data.foto ? await getImage({ src: FOTOS[data.foto].src, width: 1200, format: 'jpg' }) : null;
 const isService = data.kind === 'servico' || data.kind === 'local';
 const isGuia = data.kind === 'guia';
