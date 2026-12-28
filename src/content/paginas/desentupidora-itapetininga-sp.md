@@ -1,7 +1,7 @@
 ---
 title: "Desentupidora em Itapetininga SP"
 seoTitle: "Desentupidora em Itapetininga SP 24h | Desentop Bairro"
-description: "Desentupidora em Itapetininga com atendimento 24 horas: pia, ralo, vaso, colunas e esgoto, limpa fossa, caixa de gordura e hidrojateamento. WhatsApp (15) 99778-2797."
+description: "Desentupidora em Itapetininga com atendimento 24 horas: pia, ralo, vaso, colunas e esgoto, limpa fossa e hidrojateamento. WhatsApp (15) 99778-2797."
 kind: local
 group: desentupidora
 order: 32
