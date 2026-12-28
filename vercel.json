@@ -34,101 +34,214 @@
       "statusCode": 301
     },
     {
-      "source": "/desentupidora-de-alto-impacto-com-atendimento-imediato-em-registro-sp",
-      "destination": "/desentupidora-registro-sp/",
+      "source": "/desentupidora-em-registro",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
-      "source": "/desentupidora-de-alto-impacto-com-atendimento-imediato-em-registro-sp/",
-      "destination": "/desentupidora-registro-sp/",
+      "source": "/desentupidora-em-registro/",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-registro",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-registro/",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-de-alto-impacto-registro-sp",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-de-alto-impacto-registro-sp/",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
       "source": "/desentupidora-registro-urgente",
-      "destination": "/desentupidora-registro-sp/",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
       "source": "/desentupidora-registro-urgente/",
-      "destination": "/desentupidora-registro-sp/",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
-      "source": "/privacy-policy",
+      "source": "/desentupidora-registro-sp",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-registro-sp/",
+      "destination": "/areas-atendidas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-de-privacidade",
       "destination": "/politica-de-privacidade/",
       "statusCode": 301
     },
     {
-      "source": "/privacy-policy/",
+      "source": "/politica-de-privacidade/",
       "destination": "/politica-de-privacidade/",
       "statusCode": 301
     },
     {
-      "source": "/hello-world",
+      "source": "/desentupidora-pia",
+      "destination": "/desentupidora-de-pia/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-pia/",
+      "destination": "/desentupidora-de-pia/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-ralo",
+      "destination": "/desentupidora-de-ralo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-ralo/",
+      "destination": "/desentupidora-de-ralo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-vasos-sanitarios",
+      "destination": "/desentupidora-de-vasos-sanitarios/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-vasos-sanitarios/",
+      "destination": "/desentupidora-de-vasos-sanitarios/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-rede-de-esgotos",
+      "destination": "/desentupimento-de-rede-de-esgotos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-rede-de-esgotos/",
+      "destination": "/desentupimento-de-rede-de-esgotos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-de-rede-de-esgotos",
+      "destination": "/desentupimento-de-rede-de-esgotos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-de-rede-de-esgotos/",
+      "destination": "/desentupimento-de-rede-de-esgotos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hidrojateamento-sp",
+      "destination": "/hidrojateamento/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hidrojateamento-sp/",
+      "destination": "/hidrojateamento/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-de-colunas",
+      "destination": "/desentupimento-de-colunas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupimento-de-colunas/",
+      "destination": "/desentupimento-de-colunas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/encanador",
+      "destination": "/encanador/",
+      "statusCode": 301
+    },
+    {
+      "source": "/encanador/",
+      "destination": "/encanador/",
+      "statusCode": 301
+    },
+    {
+      "source": "/esgotamento-de-caixa-de-gordura",
+      "destination": "/esgotamento-de-caixa-de-gordura/",
+      "statusCode": 301
+    },
+    {
+      "source": "/esgotamento-de-caixa-de-gordura/",
+      "destination": "/esgotamento-de-caixa-de-gordura/",
+      "statusCode": 301
+    },
+    {
+      "source": "/limpa-fossa",
+      "destination": "/limpa-fossa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/limpa-fossa/",
+      "destination": "/limpa-fossa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/video-inspecao",
+      "destination": "/video-inspecao/",
+      "statusCode": 301
+    },
+    {
+      "source": "/video-inspecao/",
+      "destination": "/video-inspecao/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desentupidora-24h",
       "destination": "/",
       "statusCode": 301
     },
     {
-      "source": "/hello-world/",
+      "source": "/desentupidora-24h/",
       "destination": "/",
       "statusCode": 301
     },
     {
-      "source": "/sitemap_index.xml",
-      "destination": "/sitemap-index.xml",
+      "source": "/desentupidora-24-horas",
+      "destination": "/",
       "statusCode": 301
     },
     {
-      "source": "/wp-sitemap.xml",
-      "destination": "/sitemap-index.xml",
+      "source": "/desentupidora-24-horas/",
+      "destination": "/",
       "statusCode": 301
     },
     {
-      "source": "/page-sitemap.xml",
-      "destination": "/sitemap-index.xml",
+      "source": "/desentupidora-em-registro-sp",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
-      "source": "/post-sitemap.xml",
-      "destination": "/sitemap-index.xml",
+      "source": "/desentupidora-em-registro-sp/",
+      "destination": "/areas-atendidas/",
       "statusCode": 301
     },
     {
-      "source": "/sitemap.xml",
-      "destination": "/sitemap-index.xml",
+      "source": "/desentupidora-itarare",
+      "destination": "/desentupidora-24-horas-itarare/",
       "statusCode": 301
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "SAMEORIGIN"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=()"
-        }
-      ]
     },
     {
-      "source": "/_astro/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
+      "source": "/desentupidora-itarare/",
+      "destination": "/desentupidora-24-horas-itarare/",
+      "statusCode": 301
     }
   ]
 }
