@@ -6,7 +6,7 @@ kind: local
 group: local
 order: 20
 intro: "Desentupimento, limpa fossa e hidrojateamento em Itu e região do DDD 15, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797."
-foto: cabo
+foto: maquina-rotativa
 cardText: "Itu e região (DDD 15)."
 related: [desentupidora-sorocaba-sp, desentupidora-de-pia, desentupidora-de-ralo, desentupidora-de-vasos-sanitarios, esgotamento-de-caixa-de-gordura, limpa-fossa, desentupimento-de-colunas, desentupimento-de-rede-de-esgotos, hidrojateamento, video-inspecao, areas-atendidas]
 faq:
