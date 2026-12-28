@@ -5,6 +5,7 @@ description: "Desentupidora em Registro SP e região do Vale do Ribeira: pia, ra
 kind: local
 group: local
 order: 30
+noindex: true
 intro: "Atendimento de desentupimento, limpa fossa e hidrojateamento em Registro e cidades vizinhas do Vale do Ribeira."
 cardText: "Registro e região do Vale do Ribeira."
 areaServed: ["Registro", "Vale do Ribeira"]
