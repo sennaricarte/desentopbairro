@@ -8,7 +8,7 @@ order: 16
 intro: "Caixa de gordura cheia causa mau cheiro e entupimento de pias e colunas. A limpeza periódica evita o problema."
 foto: caixa-gordura
 cardText: "Sucção e limpeza de caixas de gordura."
-related: [desentupidora-de-pia, desentupimento-de-colunas, hidrojateamento, limpa-fossa, desentupidora-registro-sp]
+related: [desentupidora-de-pia, desentupimento-de-colunas, hidrojateamento, limpa-fossa]
 faq:
   - q: "Com que frequência limpar a caixa de gordura?"
     a: "Como referência geral: residências a cada 6 meses e condomínios a cada 3 meses. Bares e restaurantes exigem limpeza bem mais frequente. A frequência real depende do uso."
@@ -22,7 +22,7 @@ faq:
     a: "Sim. É possível programar limpezas periódicas conforme o volume de uso, para evitar entupimento e mau cheiro em horário de movimento. Fale pelo WhatsApp para combinar a periodicidade."
 updated: 2026-12-14
 ---
-A caixa de gordura é um dos itens mais esquecidos do imóvel — até a pia da cozinha parar, o mau cheiro tomar a cozinha ou o restaurante ter que fechar no meio do almoço. A Desentop Bairro coordena esgotamento e limpeza de caixa de gordura em residências, condomínios, bares, restaurantes e comércios em Registro, nas cidades do Vale do Ribeira e em Itararé, com serviços executados por empresas parceiras e atendimento pelo telefone e WhatsApp (15) 99778-2797.
+A caixa de gordura é um dos itens mais esquecidos do imóvel — até a pia da cozinha parar, o mau cheiro tomar a cozinha ou o restaurante ter que fechar no meio do almoço. A Desentop Bairro coordena esgotamento e limpeza de caixa de gordura em residências, condomínios, bares, restaurantes e comércios em Sorocaba e região (DDD 15), incluindo Itu e Itararé, com serviços executados por empresas parceiras e atendimento pelo telefone e WhatsApp (15) 99778-2797.
 
 ## Para que serve a caixa de gordura
 
@@ -71,6 +71,6 @@ Para facilitar o atendimento, localize a tampa da caixa antes da chegada da equi
 
 Esses cuidados espaçam as limpezas, mas não as eliminam: a caixa foi feita para acumular gordura, e o esvaziamento periódico faz parte da manutenção do imóvel.
 
-## Atendimento em Registro, Vale do Ribeira e Itararé
+## Atendimento em Sorocaba e região (DDD 15)
 
-Atendemos residências, condomínios, restaurantes, lanchonetes, mercados, pousadas e comércios ao longo da BR-116 e nas cidades da região. Veja a cobertura na página de [desentupidora em Registro](/desentupidora-registro-sp/). Ao chamar pelo WhatsApp, informe se é residência ou comércio, quando foi a última limpeza (se souber) e onde fica a tampa da caixa. Você conhece as condições do serviço antes de aprovar.
+Atendemos residências, condomínios, restaurantes, lanchonetes, mercados, pousadas e comércios ao longo da BR-116 e nas cidades da região. Veja a cobertura na página de [áreas atendidas](/areas-atendidas/). Ao chamar pelo WhatsApp, informe se é residência ou comércio, quando foi a última limpeza (se souber) e onde fica a tampa da caixa. Você conhece as condições do serviço antes de aprovar.
