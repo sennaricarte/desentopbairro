@@ -6,9 +6,9 @@ kind: local
 group: local
 order: 20
 intro: "Desentupimento, limpa fossa e hidrojateamento em Itu e região do DDD 15, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797."
-foto: maquina-rotativa
+foto: "maquina-rotativa"
 cardText: "Itu e região (DDD 15)."
-related: [desentupidora-sorocaba-sp, desentupidora-de-pia, desentupidora-de-ralo, desentupidora-de-vasos-sanitarios, esgotamento-de-caixa-de-gordura, limpa-fossa, desentupimento-de-colunas, desentupimento-de-rede-de-esgotos, hidrojateamento, video-inspecao, areas-atendidas]
+related: [desentupidora-sorocaba-sp, desentupidora-de-pia, desentupidora-de-ralo, desentupidora-de-vasos-sanitarios, esgotamento-de-caixa-de-gordura, limpa-fossa, desentupimento-de-colunas, desentupidora-de-rede-de-esgotos, hidrojateamento, video-inspecao, areas-atendidas]
 faq:
   - q: "Vocês atendem em Itu à noite e nos fins de semana?"
     a: "Sim. O atendimento é 24 horas, todos os dias. Chame pelo WhatsApp ou ligue para (15) 99778-2797 e informe o endereço para confirmar a disponibilidade no momento."
@@ -20,9 +20,14 @@ faq:
     a: "Sim. Desentupimento de colunas, limpeza de caixa de gordura coletiva, hidrojateamento de redes e vídeo inspeção são serviços comuns em condomínios, restaurantes e comércios da cidade."
   - q: "Como peço orçamento antes de aprovar o serviço?"
     a: "Chame no WhatsApp, informe o bairro, o tipo de problema e envie uma foto, se puder. Você recebe a avaliação do caso e só aprova o serviço depois de conhecer as condições."
+  - q: "O serviço tem garantia?"
+    a: "Sim. Os serviços têm garantia de 90 dias, conforme o prazo legal do Código de Defesa do Consumidor. Guarde o comprovante do atendimento."
+  - q: "Como funciona o pagamento facilitado?"
+    a: "As condições de pagamento são combinadas no atendimento, antes do serviço. Chame no WhatsApp (15) 99778-2797 e informe o problema para receber as condições."
 areaServed: ["Itu", "DDD 15"]
 updated: 2026-12-28
 ---
+
 Entupimento em Itu não escolhe hora: pia da cozinha cheia no horário do almoço, vaso transbordando à noite, ralo do banheiro voltando água no fim de semana ou caixa de gordura vazando em restaurante em pleno movimento. Quando isso acontece, a primeira providência é parar de usar o ponto entupido e pedir ajuda de quem trabalha com desentupimento todos os dias, antes que um refluxo pequeno vire transbordamento, mau cheiro e prejuízo maior.
 
 Com mais de 15 anos de experiência, a Desentop Bairro coordena atendimento de desentupimento, limpa fossa e hidrojateamento em Itu, com serviços executados por empresas parceiras e atendimento 24 horas, todos os dias, pelo telefone e WhatsApp (15) 99778-2797. Informe a cidade, o bairro e o tipo de problema para confirmar a disponibilidade para o seu endereço e as condições do serviço antes de aprovar.
@@ -96,7 +101,7 @@ Nessas situações, evite jogar produtos químicos fortes nos canos: eles rarame
 
 ## Bairros e região atendidos
 
-O atendimento em Itu alcança bairros de todas as regiões da cidade, como Centro, Vila Nova, Padre Bento, Brasil, Jardim Convenção, Parque Industrial, Cidade Nova, Jardim Aeroporto, Vila Roma e a região do Pirapitingui. Para cidades vizinhas, como Votorantim, Cabreúva, Porto Feliz, [Sorocaba](/desentupidora-sorocaba-sp/) e Indaiatuba, confirme a cobertura pelo telefone ou WhatsApp antes de agendar. Em áreas mais distantes e chácaras, o agendamento pode precisar de antecedência maior, principalmente para serviços com caminhão, como limpa fossa e esgotamento de caixa de gordura. Veja a cobertura completa na página de [áreas atendidas](/areas-atendidas/).
+O atendimento em Itu alcança bairros de todas as regiões da cidade, como Centro, Vila Nova, Padre Bento, Brasil, Jardim Convenção, Parque Industrial, Cidade Nova, Jardim Aeroporto, Vila Roma e a região de Pirapitingui. Para cidades vizinhas, como Votorantim, Cabreúva, Porto Feliz, [Sorocaba](/desentupidora-sorocaba-sp/) e Indaiatuba, confirme a cobertura pelo telefone ou WhatsApp antes de agendar. Em áreas mais distantes e chácaras, o agendamento pode precisar de antecedência maior, principalmente para serviços com caminhão, como limpa fossa e esgotamento de caixa de gordura. Veja a cobertura completa na página de [áreas atendidas](/areas-atendidas/).
 
 ## Por que chamar a Desentop Bairro
 
@@ -106,6 +111,8 @@ O atendimento em Itu alcança bairros de todas as regiões da cidade, como Centr
 - **Condições claras antes de aprovar.** Você confirma a disponibilidade para o seu endereço e as condições do serviço antes de aprovar — sem surpresa no momento do atendimento.
 - **Prazos médios informados.** Em média, de 30 a 45 minutos no centro e de 45 a 70 minutos na zona rural e em bairros mais afastados, conforme o trânsito e a disponibilidade no momento do chamado.
 - **Sem quebra à toa.** Na maioria dos casos, a desobstrução é feita por dentro da tubulação, e a vídeo inspeção localiza a causa antes de qualquer obra.
+- **Pagamento facilitado.** As condições são combinadas no atendimento, antes do serviço.
+- **Garantia de 90 dias.** Conforme o prazo legal do Código de Defesa do Consumidor.
 
 ## Como pedir atendimento em Itu
 
