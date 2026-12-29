@@ -23,7 +23,7 @@ export default defineConfig({
   markdown: { processor: satteri({ features: { gfm: true, smartPunctuation: true } }) },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/desentupidora-registro-sp/'),
       serialize(item) {
         const path = new URL(item.url).pathname.replace(/^\/|\/$/g, '');
         const updated = path === '' ? homeUpdated : updatedBySlug.get(path);

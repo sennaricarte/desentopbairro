@@ -1,13 +1,13 @@
 ---
 title: "Como Desentupir Pia de Cozinha: Passo a Passo Seguro"
 seoTitle: "Como Desentupir Pia de Cozinha Passo a Passo | Desentop Bairro"
-description: "Como desentupir pia de cozinha em casa: água quente, desentupidor e sifão. Veja o que evitar e quando chamar um profissional em Registro e Itararé."
+description: "Como desentupir pia de cozinha em casa: água quente, desentupidor e sifão. Veja o que evitar e quando chamar um profissional em Sorocaba e região (DDD 15)."
 kind: guia
 group: guias
 order: 10
 intro: "Pia cheia e a água não desce? Veja o que fazer em casa, em ordem, e quando é hora de chamar um profissional."
 cardText: "O que fazer em casa, com segurança, e quando chamar um profissional."
-related: [desentupidora-de-pia, desentupidora-de-ralo, esgotamento-de-caixa-de-gordura, desentupidora-registro-sp, desentupidora-24-horas-itarare]
+related: [desentupidora-de-pia, desentupidora-de-ralo, esgotamento-de-caixa-de-gordura, desentupidora-24-horas-itarare]
 faq:
   - q: "Bicarbonato e vinagre desentopem a pia da cozinha?"
     a: "Ajudam em acúmulos leves e reduzem o mau cheiro. Não desfazem um bloqueio compacto de gordura. Se a água continua parada, use o desentupidor de borracha ou limpe o sifão."
@@ -90,7 +90,7 @@ Chame um profissional se:
 
 Nesses casos, a obstrução costuma estar no cano principal, na coluna ou na caixa de gordura. O equipamento manual não alcança.
 
-A Desentop Bairro atende 24 horas, todos os dias, em casas, apartamentos e comércios. Veja o serviço de [desentupidora de pia](/desentupidora-de-pia/) e as páginas de [desentupidora em Registro](/desentupidora-registro-sp/) e [desentupidora em Itararé](/desentupidora-24-horas-itarare/). Descreva o problema no WhatsApp e peça o orçamento antes de aprovar o serviço.
+A Desentop Bairro atende 24 horas, todos os dias, em casas, apartamentos e comércios. Veja o serviço de [desentupidora de pia](/desentupidora-de-pia/) e as páginas de [desentupidora em Sorocaba](/desentupidora-sorocaba-sp/) e [desentupidora em Itararé](/desentupidora-24-horas-itarare/). Descreva o problema no WhatsApp e peça o orçamento antes de aprovar o serviço.
 
 ## Como evitar que a pia entupa de novo
 
