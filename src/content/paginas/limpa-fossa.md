@@ -8,7 +8,7 @@ order: 11
 intro: "Fossa cheia causa mau cheiro, refluxo e contaminação do solo. O esvaziamento periódico evita esses problemas."
 foto: fossa
 cardText: "Fossa séptica e sumidouro, com sucção a vácuo."
-related: [esgotamento-de-lamas, coleta-e-transportes-de-residuos, hidrojateamento, desentupidora-registro-sp, esgotamento-de-caixa-de-gordura]
+related: [esgotamento-de-lamas, coleta-e-transportes-de-residuos, hidrojateamento, esgotamento-de-caixa-de-gordura]
 faq:
   - q: "Quando devo limpar a fossa?"
     a: "Quando houver mau cheiro, refluxo, vaso lento ou a fossa estiver cheia. A frequência ideal depende do tamanho da fossa e do número de usuários."
@@ -18,11 +18,11 @@ faq:
     a: "Como referência geral, fossas residenciais costumam ser esvaziadas a cada um a três anos, conforme o tamanho do tanque e o número de moradores. Imóveis com muitos usuários, comércios e pousadas precisam de intervalos menores."
   - q: "O caminhão precisa chegar perto da fossa?"
     a: "Sim. A mangueira de sucção tem alcance limitado, então o ideal é que o caminhão consiga estacionar a poucos metros da tampa. Se o acesso for difícil, avise ao pedir o serviço para a equipe avaliar a melhor forma de atendimento."
-  - q: "Vocês atendem área rural e sítios na região de Registro?"
-    a: "Sim. Atendemos Registro, cidades do Vale do Ribeira e Itararé, incluindo áreas rurais. Para locais afastados, o agendamento com antecedência ajuda a programar o deslocamento do caminhão."
+  - q: "Vocês atendem área rural e sítios em Sorocaba e região (DDD 15)?"
+    a: "Sim. Atendemos Sorocaba e região (DDD 15), incluindo Itu e Itararé e áreas rurais. Para locais afastados, o agendamento com antecedência ajuda a programar o deslocamento do caminhão."
 updated: 2026-12-14
 ---
-Em grande parte de Registro, do Vale do Ribeira e das áreas rurais da região, o esgoto não vai para a rede pública: vai para a fossa. Quando ela enche, os sinais aparecem dentro de casa — vaso lento, refluxo no ralo, mau cheiro no quintal. A Desentop Bairro coordena o serviço de limpa fossa e esvaziamento de fossa séptica e sumidouro com caminhão de auto vácuo, executado por empresas parceiras, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797.
+Em grande parte de Sorocaba e região (DDD 15) e das áreas rurais, o esgoto não vai para a rede pública: vai para a fossa. Quando ela enche, os sinais aparecem dentro de casa — vaso lento, refluxo no ralo, mau cheiro no quintal. A Desentop Bairro coordena o serviço de limpa fossa e esvaziamento de fossa séptica e sumidouro com caminhão de auto vácuo, executado por empresas parceiras, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797.
 
 ## Como a fossa séptica funciona
 
@@ -66,6 +66,6 @@ A fossa depende de bactérias para degradar o material, e alguns descartes preju
 
 Fossa e caixa de gordura são sistemas diferentes: a caixa retém a gordura da cozinha antes da rede ou da fossa, e precisa de limpeza bem mais frequente. Se o problema é só na pia da cozinha, veja o serviço de [esgotamento de caixa de gordura](/esgotamento-de-caixa-de-gordura/). Para reservatórios de lamas e outros efluentes, veja [esgotamento de lamas](/esgotamento-de-lamas/) e [coleta e transporte de resíduos](/coleta-e-transportes-de-residuos/).
 
-## Atendimento em Registro, Vale do Ribeira e Itararé
+## Atendimento em Sorocaba e região (DDD 15)
 
-Atendemos residências, sítios, chácaras, pousadas, comércios e condomínios em [Registro e região](/desentupidora-registro-sp/) e em Itararé. Ao chamar pelo WhatsApp, informe a cidade e o bairro ou estrada, se o imóvel é residência ou comércio, quando foi a última limpeza (se souber) e como é o acesso para o caminhão. Com essas informações, você conhece as condições do serviço antes de aprovar.
+Atendemos residências, sítios, chácaras, pousadas, comércios e condomínios em [Sorocaba e região](/areas-atendidas/) e em [Itararé](/desentupidora-24-horas-itarare/). Ao chamar pelo WhatsApp, informe a cidade e o bairro ou estrada, se o imóvel é residência ou comércio, quando foi a última limpeza (se souber) e como é o acesso para o caminhão. Com essas informações, você conhece as condições do serviço antes de aprovar.
