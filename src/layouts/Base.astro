@@ -5,6 +5,7 @@ import JsonLd from '../components/JsonLd.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MobileBar from '../components/MobileBar.astro';
+import WhatsAppFloat from '../components/WhatsAppFloat.astro';
 import ConsentGtm from '../components/ConsentGtm.astro';
 interface Crumb { name: string; path: string }
 interface Props {
@@ -37,6 +38,7 @@ const { title, description, noindex = false, pageName, crumbs = [], service = nu
     <main id="conteudo"><slot /></main>
     <Footer />
     <MobileBar />
+    <WhatsAppFloat />
     <ConsentGtm />
     <script>
       // Vercel Web Analytics + eventos de conversão (telefone e WhatsApp).
