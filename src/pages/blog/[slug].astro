@@ -1,0 +1,65 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Foto from '../../components/Foto.astro';
+import { waLink } from '../../config/site';
+
+export async function getStaticPaths() {
+  const artigos = await getCollection('artigos');
+  return artigos.map((a) => ({ params: { slug: a.id }, props: { a } }));
+}
+
+const { a } = Astro.props;
+const { Content } = await render(a);
+const d = a.data;
+const crumbs = [
+  { name: 'Início', path: '/' },
+  { name: 'Blog', path: '/blog/' },
+  { name: d.title, path: `/blog/${a.id}/` },
+];
+const dataFmt = d.date.toLocaleDateString('pt-BR', {
+  day: '2-digit',
+  month: 'long',
+  year: 'numeric',
+});
+---
+<Base
+  title={d.seoTitle}
+  description={d.description}
+  pageName={d.title}
+  ogType="article"
+  article={{ headline: d.title, dateModified: d.date.toISOString() }}
+  crumbs={crumbs}
+>
+  <Crumbs items={crumbs} />
+  <article class="wrap">
+    <h1>{d.title}</h1>
+    <p>
+      <time datetime={d.date.toISOString()}>{dataFmt}</time>
+      {' · '}
+      {d.autor}
+      {d.tags.length > 0 && (
+        <>
+          {' · '}
+          {d.tags.join(', ')}
+        </>
+      )}
+    </p>
+    {d.foto && <Foto name={d.foto} priority />}
+    <Content />
+    <p>
+      Precisa de uma desentupidora agora?{' '}
+      <a href={waLink()}>Chame no WhatsApp (15) 99778-2797</a> — atendimento 24 horas,
+      todos os dias, em Sorocaba e região (DDD 15).
+    </p>
+    {d.servico && (
+      <p>
+        <a href={`/${d.servico}/`}>Ver o serviço relacionado</a>
+      </p>
+    )}
+    <p>
+      <a href="/blog/">Voltar para o blog</a>
+    </p>
+  </article>
+</Base>
