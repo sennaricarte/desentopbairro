@@ -184,16 +184,6 @@
       "statusCode": 301
     },
     {
-      "source": "/limpa-fossa",
-      "destination": "/limpa-fossa/",
-      "statusCode": 301
-    },
-    {
-      "source": "/limpa-fossa/",
-      "destination": "/limpa-fossa/",
-      "statusCode": 301
-    },
-    {
       "source": "/video-inspecao",
       "destination": "/video-inspecao/",
       "statusCode": 301
