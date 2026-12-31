@@ -20,6 +20,8 @@ faq:
     a: "Sim. Atendemos ralos de quintal, varanda, garagem e área de serviço, inclusive os entupidos com areia, folhas e resíduos de chuva."
   - q: "Com que frequência devo limpar os ralos?"
     a: "Retirar cabelos e resíduos da grelha toda semana já ajuda muito. A limpeza completa da caixa sifonada, a cada poucos meses, evita mau cheiro e entupimento."
+- q: "Quanto tempo a Desentop leva para chegar?"
+  a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-14
 ---
 Ralo lento parece problema pequeno até a água começar a voltar pelo banheiro ou alagar a área de serviço. A Desentop Bairro atende desentupimento de ralo de cozinha, banheiro, área de serviço, varanda, garagem e quintal em Sorocaba e região (DDD 15), incluindo Itu e Itararé, 24 horas, todos os dias, com serviços executados por empresas parceiras. Chame pelo telefone ou WhatsApp (15) 99778-2797.
@@ -66,3 +68,15 @@ O objetivo é sempre resolver sem quebrar piso ou parede, usando os acessos exis
 ## Atendimento em Sorocaba e região (DDD 15)
 
 Atendemos residências, condomínios e empresas. Veja a cobertura na página de [áreas atendidas](/areas-atendidas/) e confirme a sua cidade pelo WhatsApp. Ao chamar, informe qual ralo está entupido (banheiro, cozinha, área de serviço ou externo), se há refluxo ou mau cheiro e se outros pontos da casa estão lentos. Com essas informações, a equipe parceira chega com o equipamento adequado e você conhece as condições do serviço antes de aprovar.
+
+## Erros comuns que pioram o entupimento do ralo
+
+Um dos erros mais comuns é jogar água fervendo, soda cáustica ou produtos corrosivos no ralo sempre que a água começa a descer devagar. Esses produtos podem danificar juntas e vedações, soltar conexões e deixar resíduos perigosos para quem for mexer no encanamento depois. Outro erro é empurrar a sujeira com arame, cabide ou vassoura: além de não resolver a causa, o objeto pode furar o cano, deslocar uma conexão ou empurrar o bloqueio para um ponto mais fundo da rede, onde o acesso fica mais difícil e o serviço fica mais demorado.
+
+Também é comum retirar a grelha e deixar o ralo aberto, o que facilita a entrada de folhas, areia, restos de obra e objetos que depois travam a tubulação. Ignorar o mau cheiro, o borbulhar e o retorno de água em outro ponto da casa é outro erro frequente: esses sinais mostram que o problema pode estar além do ralo, na rede de esgoto. Quando a água já não desce, quando há refluxo ou quando o ralo transborda na chuva, o melhor é parar de forçar e chamar uma equipe com equipamento próprio, que identifica onde está o bloqueio e resolve sem quebrar piso ou parede.
+
+## Como é feito o desentupimento de ralo pela Desentop
+
+O atendimento começa no WhatsApp (15) 99778-2797, funciona 24 horas e serve para emergências e para agendamentos. A equipe confirma o tipo de ralo, onde fica o problema e quais sinais você percebeu, e orienta o que fazer até a chegada do técnico, como evitar jogar mais água no ralo e não usar o ponto entupido. Com mais de 15 anos de experiência, o serviço é feito com máquina de cabo e outros equipamentos adequados ao tipo de tubulação, com remoção dos resíduos, teste de escoamento e limpeza da área atendida.
+
+Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. Depois do serviço, o técnico confere se a água escoa bem, verifica se não há retorno em outro ralo e explica o que foi encontrado na tubulação. O pagamento é facilitado e o serviço tem garantia de 90 dias, para que você possa usar o ralo com tranquilidade depois do desentupimento.
