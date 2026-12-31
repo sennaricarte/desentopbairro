@@ -45,6 +45,15 @@ A **Desentop Bairro** atende residências, condomínios e comércios. Abaixo est
 3. **Desobstrução:** o profissional usa o equipamento adequado ao tipo de tubulação, buscando preservar piso e paredes.
 4. **Orientação:** explicamos a causa e como evitar que o problema volte.
 
+## O que costuma causar entupimentos
+
+- **Gordura e restos de comida** na pia da cozinha.
+- **Cabelo, sabão e fiapos** em ralos e tanques.
+- **Papel em excesso, absorventes e lenços** no vaso sanitário.
+- **Raízes, entulho e falta de manutenção** em caixas e redes externas.
+
+Se o problema voltar com frequência, a causa pode estar na tubulação. Nesse caso, a [vídeo inspeção](/video-inspecao/) ajuda a localizar o ponto antes de qualquer reparo.
+
 ## Sinais de que você precisa de uma desentupidora
 
 - **Água descendo devagar:** a pia, o vaso ou o ralo escoam devagar, mesmo depois de limpar o sifão e o ralo.
