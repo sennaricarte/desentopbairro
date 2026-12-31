@@ -91,3 +91,10 @@ A vídeo-inspeção é usada em casas, apartamentos, condomínios, comércios e 
 ## Quando chamar a Desentop Bairro
 
 Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando o entupimento voltar com frequência, quando houver suspeita de cano rachado ou raiz, quando aparecer mancha de umidade sem vazamento visível ou antes de obras que mexam na tubulação. O atendimento é 24 horas, todos os dias, com mais de 15 anos de experiência em Sorocaba e região.
+## Vídeo-inspeção antes de comprar ou alugar um imóvel
+
+Quem vai comprar ou alugar uma casa ou apartamento costuma verificar pintura, piso e telhado, mas quase nunca verifica a tubulação — e é justamente ela que pode gerar o maior prejuízo depois da mudança. Um cano rachado, uma raiz crescendo dentro da rede ou uma coluna com incrustação não aparecem na visita ao imóvel, mas aparecem no primeiro mês de uso, quando o esgoto começa a voltar pelo ralo.
+
+A vídeo-inspeção antes da compra ou do aluguel mostra o estado real da tubulação: se há rachaduras, raízes, desalinhamento, corrosão ou obstruções em formação. Com o diagnóstico em mãos, o comprador ou o locatário sabe o que precisa ser resolvido antes de fechar o negócio e pode negociar o reparo com o proprietário. Para quem aluga, a inspeção também serve como registro do estado da tubulação no início do contrato.
+
+Em imóveis antigos, a inspeção é ainda mais importante: tubulações com muitos anos de uso acumulam desgaste que não aparece por fora. Se você está comprando ou alugando em Sorocaba e região, chame a Desentop Bairro no WhatsApp (15) 99778-2797 e combine a vídeo-inspeção. O atendimento é 24 horas, todos os dias, e o serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor.
