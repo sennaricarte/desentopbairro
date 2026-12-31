@@ -85,3 +85,10 @@ A rede de esgoto atende casas, apartamentos, condomínios, comércios e indústr
 ## Quando chamar a Desentop Bairro
 
 Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando o esgoto voltar pelo ralo ou pelo vaso, quando vários pontos ficarem lentos ao mesmo tempo, quando houver cheiro de esgoto ou quando o problema se repetir. O atendimento é 24 horas, todos os dias, com mais de 15 anos de experiência em Sorocaba e região. Em caso de retorno de esgoto, não espere: quanto antes o atendimento começa, menor o risco à saúde e ao imóvel.
+## Rede de esgoto e rede pluvial: não misture
+
+A rede de esgoto e a rede pluvial são sistemas diferentes e não devem se misturar. A rede de esgoto leva a água de pias, vasos, ralos e tanques para tratamento. A rede pluvial leva a água da chuva — de calhas, telhados e quintais — para a sarjeta e para as bocas de lobo. Quando a calha é ligada na rede de esgoto, cada chuva forte joga um volume enorme de água em uma tubulação feita para um volume bem menor, e o resultado é o retorno do esgoto para dentro de casa.
+
+Em época de chuva, esse é um dos problemas mais comuns em Sorocaba e região: o esgoto volta pelo ralo do banheiro e pelo vaso justamente nos dias de chuva forte, mesmo sem nenhum entupimento por gordura ou objeto. Nesses casos, o primeiro passo é verificar para onde vai a água da calha. Se a calha deságua na rede de esgoto, a solução é desviar a água pluvial para a sarjeta, como deve ser.
+
+Também vale verificar se a tampa da caixa de inspeção está em bom estado e se a rede não recebe água de quintal empoçado. Com a rede de esgoto separada da rede pluvial e com a caixa de gordura limpa com regularidade, o risco de retorno em época de chuva cai muito. Se o retorno acontecer mesmo assim, chame a Desentop Bairro no WhatsApp (15) 99778-2797: o atendimento é 24 horas e a vídeo-inspeção mostra o ponto exato do problema.
