@@ -87,3 +87,10 @@ Esgotamento do poço, remoção de lama e sedimentos e limpeza das paredes. Para
 ## Quando chamar a Desentop Bairro
 
 Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando a água do poço ficar turva ou com odor, quando houver areia na torneira, quando a bomba trabalhar mais que o normal, quando a vazão cair ou quando o poço estiver sem limpeza há muito tempo. O atendimento é 24 horas, todos os dias, com mais de 15 anos de experiência em esgotamento em Sorocaba e região.
+## Poço e fossa: entenda a diferença
+
+Poço e fossa são coisas diferentes e muita gente confunde os dois. O poço capta água — artesiano, caipira ou de recalque — para uso no imóvel. A fossa recebe o esgoto da casa e separa os sólidos, que se acumulam no fundo como lodo. O poço precisa de limpeza para manter a qualidade da água e o funcionamento da bomba. A fossa precisa de esgotamento para retirar o lodo acumulado e evitar o transbordamento.
+
+Os cuidados também são diferentes. No poço, o que importa é a qualidade da água captada, a tampa fechada e a bomba funcionando. Na fossa, o que importa é não jogar gordura, restos de comida e lixo no esgoto, e esgotar o lodo com regularidade. Em imóveis com os dois — poço de água e fossa de esgoto —, os dois precisam de manutenção, cada um com a sua rotina.
+
+Se o seu imóvel tem poço e fossa, vale programar a manutenção dos dois juntos: a equipe avalia o poço e a fossa na mesma visita e indica a frequência ideal de cada um. Chame a Desentop Bairro no WhatsApp (15) 99778-2797. O atendimento é 24 horas, todos os dias, com mais de 15 anos de experiência em Sorocaba e região, e o serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor.
