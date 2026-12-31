@@ -20,6 +20,8 @@ faq:
     a: "O resíduo deve seguir para destino autorizado. Peça essa informação ao contratar qualquer empresa do ramo, inclusive a nossa."
   - q: "Vocês fazem limpeza programada para restaurantes e condomínios?"
     a: "Sim. É possível programar limpezas periódicas conforme o volume de uso, para evitar entupimento e mau cheiro em horário de movimento. Fale pelo WhatsApp para combinar a periodicidade."
+- q: "Quanto tempo a Desentop leva para chegar?"
+  a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-14
 ---
 A caixa de gordura é um dos itens mais esquecidos do imóvel — até a pia da cozinha parar, o mau cheiro tomar a cozinha ou o restaurante ter que fechar no meio do almoço. A Desentop Bairro coordena esgotamento e limpeza de caixa de gordura em residências, condomínios, bares, restaurantes e comércios em Sorocaba e região (DDD 15), incluindo Itu e Itararé, com serviços executados por empresas parceiras e atendimento pelo telefone e WhatsApp (15) 99778-2797.
@@ -74,3 +76,15 @@ Esses cuidados espaçam as limpezas, mas não as eliminam: a caixa foi feita par
 ## Atendimento em Sorocaba e região (DDD 15)
 
 Atendemos residências, condomínios, restaurantes, lanchonetes, mercados, pousadas e comércios ao longo da BR-116 e nas cidades da região. Veja a cobertura na página de [áreas atendidas](/areas-atendidas/). Ao chamar pelo WhatsApp, informe se é residência ou comércio, quando foi a última limpeza (se souber) e onde fica a tampa da caixa. Você conhece as condições do serviço antes de aprovar.
+
+## Erros comuns na limpeza da caixa de gordura
+
+Um dos erros mais comuns é jogar água quente, soda cáustica ou produtos corrosivos na caixa de gordura para tentar dissolver a gordura acumulada. Esses produtos podem danificar a caixa e a tubulação, soltar conexões e deixar resíduos perigosos para quem for fazer a limpeza depois. Outro erro é abrir a caixa sem equipamento de proteção e sem saber onde descartar o material retirado: a gordura e a água contaminada não devem ir para o ralo, para o quintal ou para a rua, e o descarte incorreto pode entupir a rede e gerar mau cheiro no local.
+
+Também é comum deixar a caixa fechada por muito tempo sem verificar o nível, só lembrando dela quando a pia já entope ou o mau cheiro aparece. Retirar apenas a camada superficial e deixar o fundo sujo é outro erro frequente: a gordura que fica no fundo volta a se acumular rápido e o entupimento retorna em pouco tempo. Quando a caixa transborda, quando há retorno de água na pia ou cheiro forte no quintal, o melhor é chamar uma equipe com equipamento próprio, que esgota, limpa e confere o escoamento sem espalhar sujeira pelo imóvel.
+
+## Como é feito o esgotamento da caixa de gordura pela Desentop
+
+O atendimento começa no WhatsApp (15) 99778-2797, funciona 24 horas e serve para emergências e para agendamentos. A equipe confirma o tipo de imóvel, onde fica a caixa de gordura e quais sinais você percebeu, e orienta o que fazer até a chegada do técnico, como evitar usar a pia e não jogar mais água no ralo. Com mais de 15 anos de experiência, o serviço é feito com sucção e limpeza da caixa, com remoção dos resíduos, teste de escoamento e limpeza da área atendida.
+
+Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. Depois do serviço, o técnico confere se a água escoa bem, verifica se não há retorno na pia e explica o que foi encontrado na caixa. O pagamento é facilitado e o serviço tem garantia de 90 dias, para que você possa usar a cozinha com tranquilidade depois da limpeza.
