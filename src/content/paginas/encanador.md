@@ -93,3 +93,10 @@ Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando aparecer mancha de um
 ## Como contratar com segurança
 
 Peça orçamento, confira o que está incluído, pergunte o prazo e a garantia antes de autorizar o serviço. Compare profissionais pelo atendimento e pela clareza das informações, não apenas pelo menor valor.
+## Vazamento e conta de água alta: como identificar
+
+A conta de água é um dos melhores indicadores de vazamento escondido. Se a conta subiu sem mudança no consumo — sem obra, sem mais moradores e sem vazamento visível —, há grande chance de haver um vazamento na tubulação embutida ou no ramal de entrada.
+
+Para confirmar, faça um teste simples: feche todas as torneiras e registros da casa, anote o número do hidrômetro e espere uma hora sem usar água. Se o número mudou, há vazamento em algum ponto da rede interna. Outro teste é verificar o vaso sanitário: coloque algumas gotas de corante alimentício na caixa de descarga e espere alguns minutos sem acionar a descarga. Se a água do vaso ficar colorida, a válvula ou a boia está vazando para dentro do vaso.
+
+Também observe manchas de umidade em piso e parede, som contínuo de água e o relógio do hidrômetro girando com tudo fechado. Com o diagnóstico confirmado, chame a Desentop Bairro no WhatsApp (15) 99778-2797: a vídeo-inspeção localiza o ponto exato do vazamento sem quebrar a parede sem necessidade. O atendimento é 24 horas, todos os dias, e o serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor.
