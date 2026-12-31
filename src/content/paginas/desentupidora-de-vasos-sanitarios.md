@@ -13,26 +13,23 @@ faq:
     a: "Depende da causa. Uma obstrução simples pode ser resolvida rapidamente. Se há raízes, gordura acumulada ou problema na rede, o serviço leva mais tempo. A avaliação no local indica a estimativa."
   - q: "O que não devo jogar no vaso?"
     a: "Absorventes, preservativos, lenços umedecidos, cotonetes, fio dental e excesso de papel. Esses itens são as principais causas de entupimento."
+  - q: "O vaso entupiu e a água está subindo. O que faço agora?"
+    a: "Não acione a descarga de novo e não jogue mais água no vaso. Chame a Desentop Bairro no WhatsApp (15) 99778-2797. O atendimento é 24 horas e a chegada é de 30 a 45 minutos no centro e de 45 a 70 minutos na zona rural e nos bairros afastados."
+  - q: "Posso usar soda cáustica para desentupir o vaso?"
+    a: "Não recomendamos. A soda cáustica pode danificar a tubulação e a louça, além de oferecer risco a quem manuseia. Prefira o desentupidor de borracha em casos leves e chame um profissional se o problema persistir."
+  - q: "O desentupimento de vaso tem garantia?"
+    a: "Sim. O serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor, e o pagamento é facilitado."
+  - q: "Vocês atendem apartamento e comércio?"
+    a: "Sim. Atendemos casas, apartamentos e empresas em Sorocaba e região, 24 horas por dia, com mais de 15 anos de experiência."
 ---
-O vaso sanitário entupido causa transtorno imediato e pode contaminar o ambiente. É importante agir rápido e com o equipamento adequado.
 
 ## Principais causas
 
-O descarte de papel higiênico em excesso, absorventes, preservativos, lenços e outros objetos é a causa mais frequente. Em alguns casos, o problema está mais adiante: raízes na rede externa ou gordura na caixa.
+- **Papel higiênico em excesso:** é a causa mais comum em residências.
+- **Objetos caídos no vaso:** escovas, brinquedos e outros itens que caem por acidente.
+- **Gordura e resíduos:** acúmulo na tubulação que reduz o fluxo.
+- **Problemas na rede de esgoto:** obstruções mais profundas que afetam vários pontos.
 
-## Sinais
-
-- Descarga fraca ou água subindo no vaso.
-- Água que não desce após a descarga.
-- Retorno de esgoto em ralos próximos.
-
-## Quanto tempo leva
-
-A duração varia conforme a dificuldade. Obstruções simples costumam ser rápidas. Casos com raízes ou gordura acumulada exigem mais tempo e podem pedir outros serviços, como o [esgotamento de caixa de gordura](/esgotamento-de-caixa-de-gordura/).
-
-## Atendimento
-
-Atendemos 24 horas. Chame pelo WhatsApp, descreva o problema e envie uma foto, se possível.
 ## Sinais de que o vaso está entupindo
 
 Nem sempre o vaso para de uma vez. Na maioria das vezes, ele avisa antes. Ficar atento a esses sinais evita o transbordamento e um problema maior na rede de esgoto:
@@ -90,3 +87,11 @@ Em qualquer um desses casos, o atendimento é o mesmo: avaliação no local, fer
 ## Quando chamar a Desentop Bairro
 
 Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando a água não descer, quando o vaso transbordar, quando o problema voltar com frequência, quando houver mau cheiro ou quando mais de um ponto da casa apresentar problema ao mesmo tempo. O atendimento é 24 horas, todos os dias, inclusive feriados. Em caso de urgência, não espere a água subir: quanto antes o atendimento começa, menor o risco de o banheiro alagar e de a obstrução atingir a rede de esgoto.
+
+## Quanto tempo leva
+
+Um vaso com obstrução simples é resolvido em menos de uma hora na maioria dos casos. O tempo depende da causa: se o bloqueio está apenas na curva do vaso ou se precisa de equipamento específico para alcançar o ramal.
+
+## Atendimento
+
+Atendemos 24 horas. Chame pelo WhatsApp (15) 99778-2797 ou acesse nossa página de contato.
