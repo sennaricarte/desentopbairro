@@ -20,6 +20,8 @@ faq:
     a: "Na maioria dos casos, não. O acesso é feito pelo sifão ou por pontos de inspeção existentes, com máquina rotativa ou hidrojateamento. Quebra só é cogitada quando há dano na tubulação, e isso é avaliado e combinado antes."
   - q: "A pia desentupiu, mas voltou a entupir em poucos dias. E agora?"
     a: "Entupimento que volta rápido costuma indicar causa fora da pia: caixa de gordura cheia, coluna obstruída ou ramal com incrustação. Nesses casos, o serviço certo pode ser a limpeza da caixa de gordura ou o desentupimento da coluna."
+- q: "Quanto tempo a Desentop leva para chegar?"
+  a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-14
 ---
 Pia entupida trava a casa inteira: a louça acumula, o preparo das refeições para e a água parada começa a cheirar mal. A Desentop Bairro atende desentupimento de pia de cozinha e banheiro, lavatório e tanque em Sorocaba e região (DDD 15), incluindo Itu e Itararé, 24 horas, todos os dias, com serviços executados por empresas parceiras. Se você procura uma desentupidora de pia na região, chame pelo WhatsApp (15) 99778-2797 e descreva o problema.
@@ -67,3 +69,15 @@ Se a pia da cozinha entope repetidamente, a causa frequentemente está na [caixa
 ## Atendimento em Sorocaba e região (DDD 15)
 
 Atendemos residências, condomínios, restaurantes, lanchonetes, mercados e comércios em geral. Veja a cobertura completa na página de [áreas atendidas](/areas-atendidas/) e confirme a sua cidade pelo WhatsApp. Ao chamar, informe se é pia de cozinha ou banheiro, se outros pontos estão lentos e envie uma foto, se puder: isso ajuda a equipe parceira a chegar com o equipamento certo e a passar as condições do serviço antes da sua aprovação.
+
+## Erros comuns que pioram o entupimento da pia
+
+Um dos erros mais comuns é insistir com soda cáustica ou com misturas caseiras sempre que a água começa a descer devagar. Esses produtos podem aquecer a tubulação, ressecar juntas e vedações e ainda deixar resíduos perigosos para quem for mexer no sifão depois. Outro erro é empurrar a sujeira com arame, cabide ou outro objeto pontudo: além de não resolver a causa, o objeto pode furar o cano, deslocar uma conexão ou empurrar o bloqueio para um ponto mais fundo, onde o acesso fica mais difícil.
+
+Também é comum desmontar o sifão sem um balde por perto, sem fechar a água e sem saber remontar as peças na ordem certa. O resultado costuma ser vazamento, mau cheiro e peças trocadas. Jogar óleo de cozinha na pia, lavar a louça sem retirar os restos de comida e ignorar o retorno de água em outra pia da casa são hábitos que transformam um entupimento simples em um problema maior. Quando a água já não desce, quando há barulho de borbulha ou cheiro forte, o melhor é parar de forçar e chamar uma equipe com equipamento próprio, que identifica onde está o bloqueio e resolve sem quebrar piso ou parede.
+
+## O que esperar do atendimento da Desentop
+
+O atendimento começa no WhatsApp (15) 99778-2797, funciona 24 horas e serve para emergências e para agendamentos. A equipe confirma o tipo de pia, os sinais que você percebeu e orienta o que fazer até a chegada do técnico, como evitar usar a pia e não jogar mais água no ralo. Com mais de 15 anos de experiência, o atendimento é feito com máquina de cabo e outros equipamentos adequados ao tipo de tubulação, sem improviso.
+
+Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. Depois do serviço, o técnico testa o escoamento, confere se não há vazamento no sifão e explica o que foi encontrado no encanamento. O pagamento é facilitado e o serviço tem garantia de 90 dias, para que você possa usar a pia com tranquilidade depois do desentupimento.
