@@ -112,3 +112,28 @@ O atendimento em Itararé alcança o Centro e bairros de todas as regiões da ci
 Ligue ou chame no WhatsApp (15) 99778-2797. Informe a cidade e o bairro, o tipo de problema (pia, vaso, ralo, esgoto, coluna, fossa ou caixa de gordura), se o imóvel usa fossa ou rede pública e envie uma foto, se puder. Com essas informações, a equipe parceira já chega com o equipamento certo e você conhece as condições do serviço antes de aprovar.
 
 Entupiu em Itararé? Não espere o problema piorar: chame a Desentop Bairro no WhatsApp (15) 99778-2797, informe o bairro e o tipo de entupimento e confirme a disponibilidade para o seu endereço. Atendimento 24 horas, todos os dias, em Itararé e região do DDD 15.
+## Esgoto voltando em época de chuva em Itararé: o que fazer
+
+Em Itararé, o retorno de esgoto em época de chuva tem causas bem conhecidas — e a maioria pode ser prevenida. A primeira é a calha ligada na rede de esgoto: a água da chuva do telhado desce pela calha e entra direto na rede de esgoto. Cada chuva forte joga um volume enorme de água em uma tubulação feita para um volume bem menor, e o esgoto volta pelos pontos mais baixos da casa, como o ralo do banheiro e o vaso.
+
+A segunda causa é a rede já parcialmente obstruída. Gordura, papel, areia e raízes reduzem o diâmetro do cano aos poucos. Em dia seco, a água ainda passa. Em dia de chuva, com o volume maior, a rede não dá conta e o esgoto retorna. Em chácaras e sítios, a fossa cheia agrava o problema: com o lodo acumulado, a fossa não segura mais nada e o retorno aparece na primeira chuva forte.
+
+Quando o esgoto voltar, não use a água: cada descarga e cada torneira aberta jogam mais água no sistema e aumentam o retorno. Afaste crianças e animais do local, proteja móveis e objetos do chão e não jogue produtos químicos na rede — eles não resolvem o retorno e podem danificar a tubulação.
+
+Para prevenir, separe a água da chuva do esgoto: as calhas devem conduzir a água pluvial até a sarjeta, de onde segue para as bocas de lobo — nunca para a rede de esgoto. Limpe a caixa de gordura com regularidade, não jogue gordura e restos de comida no ralo da pia e mantenha as caixas de inspeção com tampa em bom estado. Em imóveis rurais, esgote a fossa com regularidade, antes que o lodo acumulado reduza a capacidade dela.
+
+Se o retorno acontecer mesmo assim, chame a Desentop Bairro no WhatsApp (15) 99778-2797. A [vídeo inspeção](/video-inspecao/) mostra o interior da tubulação e aponta a causa exata, e o [desentupimento de rede de esgotos](/desentupimento-de-rede-de-esgotos/) resolve o bloqueio com a ferramenta adequada.
+
+## Perguntas frequentes sobre desentupimento em Itararé
+
+### O esgoto volta em Itararé quando chove forte?
+
+Pode voltar, principalmente quando a calha é ligada na rede de esgoto ou quando a rede já está parcialmente obstruída por gordura e resíduos. Em dia de chuva forte, a rede recebe um volume maior do que consegue escoar e o esgoto volta pelos pontos mais baixos da casa. Verifique para onde vai a água da calha e chame a Desentop Bairro no WhatsApp (15) 99778-2797.
+
+### Vocês atendem chácaras e sítios na zona rural de Itararé?
+
+Sim. Atendemos chácaras, sítios e imóveis da zona rural de Itararé, inclusive locais com fossa séptica e sumidouro. Informe o endereço e se há acesso para o caminhão de auto vácuo chegar perto da tampa da fossa.
+
+### Como funciona o atendimento para condomínios em Itararé?
+
+O síndico ou a administradora chama no WhatsApp (15) 99778-2797 e informa o condomínio, os sintomas e os andares afetados. Atendemos colunas, rede comum, caixas de gordura e fossas de condomínios, com pagamento facilitado e garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor.
