@@ -20,6 +20,8 @@ faq:
     a: "Sim. A mangueira de sucção tem alcance limitado, então o ideal é que o caminhão consiga estacionar a poucos metros da tampa. Se o acesso for difícil, avise ao pedir o serviço para a equipe avaliar a melhor forma de atendimento."
   - q: "Vocês atendem área rural e sítios em Sorocaba e região (DDD 15)?"
     a: "Sim. Atendemos Sorocaba e região (DDD 15), incluindo Itu e Itararé e áreas rurais. Para locais afastados, o agendamento com antecedência ajuda a programar o deslocamento do caminhão."
+- q: "Quanto tempo a Desentop leva para chegar?"
+  a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-14
 ---
 Em grande parte de Sorocaba e região (DDD 15) e das áreas rurais, o esgoto não vai para a rede pública: vai para a fossa. Quando ela enche, os sinais aparecem dentro de casa — vaso lento, refluxo no ralo, mau cheiro no quintal. A Desentop Bairro coordena o serviço de limpa fossa e esvaziamento de fossa séptica e sumidouro com caminhão de auto vácuo, executado por empresas parceiras, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797.
@@ -69,3 +71,15 @@ Fossa e caixa de gordura são sistemas diferentes: a caixa retém a gordura da c
 ## Atendimento em Sorocaba e região (DDD 15)
 
 Atendemos residências, sítios, chácaras, pousadas, comércios e condomínios em [Sorocaba e região](/areas-atendidas/) e em [Itararé](/desentupidora-24-horas-itarare/). Ao chamar pelo WhatsApp, informe a cidade e o bairro ou estrada, se o imóvel é residência ou comércio, quando foi a última limpeza (se souber) e como é o acesso para o caminhão. Com essas informações, você conhece as condições do serviço antes de aprovar.
+
+## Erros comuns na limpeza de fossa
+
+Um dos erros mais comuns é esperar a fossa transbordar para chamar ajuda: quando o esgoto já volta para dentro de casa ou aflora no quintal, o problema já atingiu o solo e a limpeza fica mais urgente e mais trabalhosa. Outro erro é jogar produtos químicos, soda cáustica ou desinfetante em excesso na fossa para tentar dissolver o conteúdo. Esses produtos podem matar as bactérias que ajudam na decomposição, danificar a tubulação e deixar resíduos perigosos para quem for fazer o esvaziamento depois.
+
+Também é comum abrir a tampa da fossa sem equipamento de proteção e sem ventilação, o que expõe a pessoa a gases e a contaminação. Descartar o conteúdo em terreno baldio, em córrego ou na rua é outro erro grave, além de contaminar o solo e a água. Ignorar os sinais de fossa cheia, como vaso lento, mau cheiro persistente e umidade no quintal, transforma um esvaziamento programado em uma emergência. Quando esses sinais aparecem, o melhor é chamar uma equipe com caminhão de sucção, que esvazia, limpa e confere o escoamento com segurança.
+
+## Como é feito o limpa fossa pela Desentop
+
+O atendimento começa no WhatsApp (15) 99778-2797, funciona 24 horas e serve para emergências e para agendamentos. A equipe confirma o tipo de fossa, onde ela fica e quais sinais você percebeu, e orienta o que fazer até a chegada do técnico, como evitar usar vasos e pias e manter pessoas e animais afastados da área. Com mais de 15 anos de experiência, o serviço é feito com caminhão de sucção a vácuo, com remoção dos resíduos, teste de escoamento e limpeza da área atendida.
+
+Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. Depois do serviço, o técnico confere se o escoamento voltou ao normal, verifica se não há retorno no vaso ou na pia e explica o que foi encontrado na fossa. O pagamento é facilitado e o serviço tem garantia de 90 dias, para que você possa usar o imóvel com tranquilidade depois do esvaziamento.
