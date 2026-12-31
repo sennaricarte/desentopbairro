@@ -13,7 +13,7 @@ faq:
     a: "Ajudam em acúmulos leves e reduzem o mau cheiro. Não desfazem um bloqueio compacto de gordura. Se a água continua parada, use o desentupidor de borracha ou limpe o sifão."
   - q: "Posso despejar água fervendo na pia?"
     a: "Prefira água bem quente, sem ferver. Água fervendo pode deformar tubos de PVC e trincar cubas de louça por choque térmico."
-  - q: "Como saber se o problema é no sifão ou no cano?"
+  - q: "Como saber se o problema é o sifão ou o cano?"
     a: "Se só uma pia está lenta, o sifão é o primeiro suspeito. Se ralo, tanque ou vaso também estão lentos, a obstrução costuma estar no cano principal ou na caixa de gordura."
   - q: "Quando devo chamar um desentupidor profissional?"
     a: "Quando vários pontos da casa estão lentos, o esgoto volta, o cheiro é forte ou o entupimento reaparece em poucos dias. Nesses casos, o desentupidor manual e o sifão não resolvem."
@@ -38,29 +38,46 @@ Se mais de um ponto está lento, pule para a seção [quando chamar um profissio
 
 ### 1. Retire a água e os resíduos
 
-Use um copo ou uma jarra para retirar a água parada. Jogue os restos de comida no lixo orgânico. Se o ralo tiver tela, retire a tela e limpe os resíduos presos.
+- Use uma panela ou um balde para tirar a água parada. Remova a tela do ralo e limpe restos de comida e gordura presa nela.
 
-### 2. Despeje água quente na pia
+### 2. Use água bem quente
 
-Aqueça dois litros de água sem ferver. Despeje devagar na pia. Aguarde alguns minutos. A água quente amolece a gordura presa nas paredes do cano e ajuda a soltá-la.
+- Despeje água bem quente aos poucos pelo ralo. Evite água fervendo. Em tubos de PVC, o calor excessivo pode deformar as juntas e os tubos.
+- Esse passo ajuda quando a gordura está mole e perto do ralo.
 
-Se o ralo começar a borbulhar, aguarde. O barulho indica que o ar está saindo da tubulação.
+### 3. Passe o desentupidor de borracha
 
-### 3. Use o desentupidor de borracha
-
-Tampe o ladrão da pia com um pano úmido e pressione o desentupidor sobre o ralo com movimentos firmes, para cima e para baixo. Faça isso por um minuto. Depois, retire o desentupidor e veja se a água começou a escoar.
-
-Se o escoamento melhorar, despeje mais água quente. Se a água não descer, siga para o próximo passo.
+- Se a pia tiver ladrão ou uma segunda cuba, tampe esses pontos com um pano úmido.
+- Deixe um pouco de água cobrindo a borracha.
+- Encaixe o desentupidor sobre o ralo.
+- Faça movimentos firmes de empurrar e puxar, por algumas vezes.
+- Puxe de uma vez e veja se a água desce.
+- Repita algumas vezes antes de passar para o próximo passo.
 
 ### 4. Limpe o sifão
 
-Coloque um balde embaixo do sifão. Segure a porca de uma ponta e desrosqueie a outra. Deixe a água escoar no balde. Retire os resíduos do copo do sifão e lave as peças com água e sabão. Reinstale com as roscas firmes, sem apertar demais.
+- O sifão é a peça curva embaixo da pia. Ele acumula gordura, resíduos e objetos pequenos.
+- Coloque um balde embaixo do sifão.
+- Gire o copo ou desrosqueie as conexões com a mão.
+- Retire e limpe os resíduos.
+- Confira as borrachas de vedação.
+- Rosqueie de volta sem forçar e teste com água.
 
-Se o sifão estiver limpo e a pia continuar lenta, o bloqueio está no cano depois do sifão.
+### 5. Bicarbonato e vinagre: o que esperar
 
-### 5. Bicarbonato de sódio e vinagre (apenas para acúmulos leves)
+- A mistura borbulha e ajuda a soltar resíduos leves e a reduzir o cheiro. Ela não desfaz um bloqueio compacto de gordura ou um objeto preso. Se a água continuar parada, avance para o próximo passo.
 
-Jogue uma xícara de bicarbonato de sódio no ralo e, em seguida, uma xícara de vinagre. Aguarde dez minutos. Despeje água bem quente. Essa mistura ajuda com acúmulos leves e mau cheiro, mas não resolve gordura compacta nem objetos presos.
+## O que não fazer
+
+- **Soda cáustica:** pode causar queimaduras na pele e nos olhos. Também pode danificar a tubulação. Se o desentupimento não resolveu, avise o técnico se você usou o produto.
+- **Misturar produtos de limpeza:** água sanitária com vinagre ou outros ácidos libera gás tóxico. Nunca misture produtos.
+- **Arame ou objetos improvisados no cano:** podem arranhar ou furar a tubulação.
+- **Insistir por muito tempo:** se nada funcionou, o bloqueio está mais adiante.
+
+## Por que a pia da cozinha entope
+
+- A causa mais comum é gordura. Ela esfria dentro do cano, gruda nas paredes e vai estreitando a passagem. Restos de comida e borra de café se somam ao acúmulo.
+- A pia da cozinha costuma ligar à caixa de gordura. Quando ela está cheia, o problema volta mesmo depois de desentupir.
 
 ## Pia de cozinha ou pia de banheiro: como diferenciar o problema
 
@@ -96,15 +113,6 @@ Se a caixa de gordura é a causa, nenhum passo deste guia resolve de forma durad
 
 Evite ter soda cáustica em casa para desentupir: o produto pode danificar a tubulação e as juntas, além de representar risco para quem manuseia e para o técnico que depois vai atender o local. Também evite arames e cabos improvisados: eles podem quebrar dentro do tubo e empurrar a obstrução para um ponto mais fundo.
 
-## O que não fazer quando a pia entope
-
-- **Não jogue soda cáustica no cano:** o produto pode danificar a tubulação e as juntas, além de representar risco para quem manuseia e para o técnico que depois vai atender o local.
-- **Não use arame ou objetos pontiagudos:** eles podem quebrar dentro do tubo e empurrar a obstrução para um ponto mais fundo e difícil de alcançar.
-- **Não despeje água fervendo na pia:** a água fervendo pode deformar tubos de PVC e trincar cubas de louça por choque térmico. Prefira água bem quente, sem ferver.
-- **Não ignore o problema quando ele volta:** entupimento repetido é sinal de obstrução parcial, raiz, gordura ou problema na rede. Esperar só deixa o serviço maior.
-- **Não quebre o piso sem diagnóstico:** quebrar sem saber o ponto exato do bloqueio aumenta o custo sem resolver a causa. A vídeo-inspeção localiza o ponto antes de qualquer quebra.
-- **Não use o triturador de pia como lixeira:** o triturador não resolve o entupimento — restos de comida, gordura e borra de café continuam descendo para o cano.
-
 ## Rotina semanal de prevenção
 
 - **Toda semana:** despeje água bem quente na pia depois de lavar a louça, para dissolver a gordura fresca antes que ela endureça.
@@ -116,16 +124,22 @@ Evite ter soda cáustica em casa para desentupir: o produto pode danificar a tub
 
 ## Quando chamar um profissional
 
-Chame um profissional quando:
+- Chame um profissional se:
+- Ralo, tanque ou vaso também estão lentos ou entupidos.
+- O esgoto volta pelos ralos.
+- O cheiro de esgoto é forte.
+- O entupimento reaparece em poucos dias.
+- O desentupidor e a limpeza do sifão não resolveram.
+- Nesses casos, a obstrução costuma estar no cano principal, na coluna ou na caixa de gordura. O equipamento profissional alcança o ponto e confirma o resultado com teste de escoamento.
+- A Desentop Bairro atende 24 horas, todos os dias, em casas, apartamentos e comércios. Veja o serviço de [desentupimento de pia](/desentupidora-de-pia/) e os [serviços de desentupimento](/desentupidora/) da Desentop Bairro.
 
-- Vários pontos da casa estão lentos ao mesmo tempo.
-- O esgoto volta pelo ralo ou pelo vaso.
-- O cheiro de esgoto é forte e constante.
-- O entupimento reaparece em poucos dias, mesmo depois de limpar o sifão.
-- A pia não escoa nada, mesmo depois de água quente, desentupidor e limpeza do sifão.
+A [Desentop Bairro](/desentupidora/) atende Sorocaba e região (DDD 15), 24 horas por dia, inclusive feriados. A chegada é de 30 a 45 minutos no centro e de 45 a 70 minutos na zona rural e nos bairros afastados. O serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor, e o pagamento é facilitado. Chame no WhatsApp (15) 99778-2797.
 
-Nesses casos, o desentupimento manual não resolve: a obstrução pode estar na tubulação principal, na caixa de gordura ou na rede de esgoto. Um profissional usa o equipamento adequado para o tipo de cano e confirma o resultado testando o escoamento.
+## Como evitar que a pia entupa de novo
 
-A [Desentop Bairro](/desentupidora/) atende Sorocaba e região (DDD 15), 24 horas por dia, inclusive feriados. A chegada é de 30 a 45 minutos no centro e de 45 a 70 minutos na zona rural e nos bairros afastados. O serviço tem garantia de 90 dias, o prazo legal do Código de Defesa do Consumidor, e o pagamento é facilitado.
-
-Chame no WhatsApp (15) 99778-2797 ou veja os [serviços de desentupimento da Desentop Bairro](/desentupidora-sorocaba-sp/).
+- Retire o excesso de gordura de pratos e panelas com papel antes de lavar.
+- Não despeje óleo usado na pia. Guarde em uma garrafa fechada e descarte em local de coleta.
+- Use ralo com tela e esvazie-a todo dia.
+- Descarte restos de comida no lixo.
+- Limpe o sifão de tempos em tempos.
+- Mantenha a [caixa de gordura](/esgotamento-de-caixa-de-gordura/) limpa.
