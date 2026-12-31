@@ -22,7 +22,7 @@ faq:
     a: "Sim. Atendemos Sorocaba e região (DDD 15), incluindo Itu e Itararé e áreas rurais. Para locais afastados, o agendamento com antecedência ajuda a programar o deslocamento do caminhão."
 - q: "Quanto tempo a Desentop leva para chegar?"
   a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
-updated: 2026-12-14
+updated: 2026-12-31
 ---
 Em grande parte de Sorocaba e região (DDD 15) e das áreas rurais, o esgoto não vai para a rede pública: vai para a fossa. Quando ela enche, os sinais aparecem dentro de casa — vaso lento, refluxo no ralo, mau cheiro no quintal. A Desentop Bairro coordena o serviço de limpa fossa e esvaziamento de fossa séptica e sumidouro com caminhão de auto vácuo, executado por empresas parceiras, com atendimento 24 horas pelo telefone e WhatsApp (15) 99778-2797.
 
