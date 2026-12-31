@@ -87,3 +87,10 @@ O hidrojato é indicado quando o entupimento é recorrente, a obstrução é ext
 ## Quando chamar a Desentop Bairro
 
 Chame a Desentop Bairro no WhatsApp (15) 99778-2797 quando o entupimento voltar sempre no mesmo trecho, quando vários pontos da casa ficarem lentos ao mesmo tempo, quando houver mau cheiro constante ou quando a caixa de gordura transbordar. O atendimento é 24 horas, todos os dias, com mais de 15 anos de experiência em Sorocaba e região.
+## Hidrojateamento em condomínios, comércios e indústrias
+
+Em condomínios, a rede comum atende dezenas de apartamentos e acumula gordura e resíduos de todas as unidades. Quando a rede comum entope, o retorno aparece nos apartamentos do térreo e dos primeiros andares, e o problema vira uma emergência para o síndico. O hidrojateamento limpa a rede comum por completo e devolve o diâmetro original da tubulação, o que evita que o entupimento volte em poucas semanas. Para condomínios, vale combinar uma rotina de limpeza da rede conforme o número de moradores e o volume de gordura gerado.
+
+Em comércios e restaurantes, o volume de gordura é ainda maior: pias de cozinha, caixas de gordura e tubulações de preparo de alimentos recebem gordura todos os dias. Nesses locais, o hidrojateamento é o método mais indicado, porque o jato remove a gordura grudada nas paredes do cano, que o cabo sozinho não tira por completo. Em indústrias, o hidrojato limpa tubulações de efluentes, tanques e canaletas com resíduos que se acumulam ao longo de vários metros de rede.
+
+Em todos esses casos, o atendimento é o mesmo: avaliação no local, escolha da pressão e do bico conforme o material e o diâmetro da tubulação, limpeza com jato e teste do escoamento ao final. Atendemos casas, condomínios, comércios e indústrias em Sorocaba e região, com mais de 15 anos de experiência. Chame no WhatsApp (15) 99778-2797.
