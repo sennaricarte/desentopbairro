@@ -20,7 +20,7 @@ faq:
     a: "Sim. Atendemos ralos de quintal, varanda, garagem e área de serviço, inclusive os entupidos com areia, folhas e resíduos de chuva."
   - q: "Com que frequência devo limpar os ralos?"
     a: "Retirar cabelos e resíduos da grelha toda semana já ajuda muito. A limpeza completa da caixa sifonada, a cada poucos meses, evita mau cheiro e entupimento."
-- q: "Quanto tempo a Desentop leva para chegar?"
+  - q: "Quanto tempo a Desentop leva para chegar?"
   a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-31
 ---
