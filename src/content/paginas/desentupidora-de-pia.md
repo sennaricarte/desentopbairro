@@ -21,7 +21,7 @@ faq:
   - q: "A pia desentupiu, mas voltou a entupir em poucos dias. E agora?"
     a: "Entupimento que volta rápido costuma indicar causa fora da pia: caixa de gordura cheia, coluna obstruída ou ramal com incrustação. Nesses casos, o serviço certo pode ser a limpeza da caixa de gordura ou o desentupimento da coluna."
   - q: "Quanto tempo a Desentop leva para chegar?"
-  a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
+    a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-31
 ---
 Pia entupida trava a casa inteira: a louça acumula, o preparo das refeições para e a água parada começa a cheirar mal. A Desentop Bairro atende desentupimento de pia de cozinha e banheiro, lavatório e tanque em Sorocaba e região (DDD 15), incluindo Itu e Itararé, 24 horas, todos os dias, com serviços executados por empresas parceiras. Se você procura uma desentupidora de pia na região, chame pelo WhatsApp (15) 99778-2797 e descreva o problema.
