@@ -20,7 +20,7 @@ faq:
     a: "Sim. A mangueira de sucção tem alcance limitado, então o ideal é que o caminhão consiga estacionar a poucos metros da tampa. Se o acesso for difícil, avise ao pedir o serviço para a equipe avaliar a melhor forma de atendimento."
   - q: "Vocês atendem área rural e sítios em Sorocaba e região (DDD 15)?"
     a: "Sim. Atendemos Sorocaba e região (DDD 15), incluindo Itu e Itararé e áreas rurais. Para locais afastados, o agendamento com antecedência ajuda a programar o deslocamento do caminhão."
-- q: "Quanto tempo a Desentop leva para chegar?"
+  - q: "Quanto tempo a Desentop leva para chegar?"
   a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-31
 ---
