@@ -20,7 +20,7 @@ faq:
     a: "O resíduo deve seguir para destino autorizado. Peça essa informação ao contratar qualquer empresa do ramo, inclusive a nossa."
   - q: "Vocês fazem limpeza programada para restaurantes e condomínios?"
     a: "Sim. É possível programar limpezas periódicas conforme o volume de uso, para evitar entupimento e mau cheiro em horário de movimento. Fale pelo WhatsApp para combinar a periodicidade."
-- q: "Quanto tempo a Desentop leva para chegar?"
+  - q: "Quanto tempo a Desentop leva para chegar?"
   a: "Na região central, a chegada costuma levar de 30 a 45 minutos. Na zona rural, o tempo estimado é de 45 a 70 minutos. O atendimento é 24 horas pelo WhatsApp (15) 99778-2797, e o serviço tem garantia de 90 dias."
 updated: 2026-12-31
 ---
